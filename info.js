@@ -8,6 +8,7 @@ const infoCopy = {
       cta: "Scrieți-mi pe WhatsApp",
       sections: [
         ["Lucrat de mână, cu grijă", "Nu creez produse în serie: fiecărei piese îi dedic timpul și atenția de care are nevoie, pentru ca voi să primiți ceva personal, lucrat de mână. Mă bucur că am lucrat deja atât cu mirese românce, cât și maghiare. Ceea ce este acum un hobby poate deveni, într-o zi, ceva mai mult."],
+        ["Voi visați, eu le pun cap la cap", "Vreți ca toate detaliile nunții să se îmbine armonios? Am absolvit un curs de organizare a nunților, așa că, pe lângă invitații și decor, vă pot ajuta să coordonați micile detalii ale evenimentului. Voi vă imaginați ziua perfectă, eu vă ajut să o transformăm într-o poveste unitară, doar a voastră!"],
         ["Hai să creăm împreună", "Modelele de pe site vă ajută să vă faceți o idee despre prețuri, dar nu trebuie să vă opriți la ele. Dacă vă imaginați o altă invitație sau un element de decor, scrieți-mi și povestiți-mi ideea voastră!"],
         ["Pe hârtie și online", "Cel mai mult îmi place să îmbin invitația pe hârtie cu cea online: astfel, invitația poate rămâne simplă, iar pe website este loc pentru toate detaliile importante. Fii și tu o mireasă Friday!"]
       ]
@@ -62,6 +63,7 @@ const infoCopy = {
       cta: "Írjatok nekem WhatsAppon",
       sections: [
         ["Kézzel, odafigyeléssel", "Nem tömegtermékeket készítek: minden darabra időt és figyelmet szánok, hogy valóban kézzel készült, személyes részlet kerülhessen a kezetekbe. Nagy öröm számomra, hogy már magyar és román menyasszonyokkal is együtt dolgozhattam. Ami most még hobbi, abból talán egyszer valami több is lehet."],
+        ["Ti megálmodjátok, én összefogom", "Szeretnétek, hogy az esküvőtök minden apró részlete összhangban legyen? Elvégeztem egy esküvőszervezői tanfolyamot, így a meghívók és a dekor mellett a nagy nap részleteinek összehangolásában is számíthattok rám. Ti megálmodjátok, én összefogom – hogy minden igazán rólatok szóljon!"],
         ["Találjuk ki együtt", "Az oldalon látható minták segítenek képet kapni az árakról, de nem kell ezeknél megállni. Ha egészen más meghívót vagy dekorelemet képzeltetek el, írjatok nekem, és találjuk ki együtt!"],
         ["Papíron és online", "A kedvencem, amikor a papíralapú és az online meghívót összekapcsolhatom: így a meghívó letisztult maradhat, a weboldalon pedig minden fontos részletnek jut hely. Legyél te is Friday menyasszony!"]
       ]
@@ -116,6 +118,7 @@ const infoCopy = {
       cta: "Message me on WhatsApp",
       sections: [
         ["Made by hand, with care", "I don't make mass-produced products: I give each piece the time and attention it needs so that you receive something personal and handmade. I've loved working with both Romanian and Hungarian brides. What is a hobby for now might one day grow into something more."],
+        ["You dream it, I'll bring it all together", "Want every little detail of your wedding to feel just right? I've completed a wedding planning course, so alongside invitations and décor, I can also help coordinate the details of your big day. You dream it, I'll help bring it all together—so your wedding feels like you in every way!"],
         ["Let's create together", "The designs on this site give you an idea of pricing, but you don't have to stop there. If you've imagined a different invitation or décor detail, message me and tell me about your idea!"],
         ["Paper and digital, together", "My favourite thing is bringing paper and online invitations together: the printed invitation can stay beautifully simple, while the website has room for all the important details. Become a Friday bride too!"]
       ]
