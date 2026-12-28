@@ -41,6 +41,7 @@ const copy = {
     priceNote: "Prețurile sunt în lei. Formularul online cu statistici este opțional; modelele fără preț afișat sunt la cerere.",
     decorEyebrow: "DINCOLO DE INVITAȚIE", decorTitle: "O zi frumoasă,<br><em>până la ultimul detaliu.</em>",
     decorIntro: "Detalii alese cu grijă pentru o sărbătoare care se simte cu adevărat a voastră.",
+    decorDeliveryNote: "Livrare: produsele care pot fi expediate costă 20 lei cu livrare la easybox. Pentru produsele care necesită livrare personală, livrarea este gratuită pe o rază de 10 km de Izvoru Crișului; fiecare kilometru în plus costă 3 lei.",
     decorWhatsApp: "Scrieți-mi pe WhatsApp pentru comandă", decorMessage: "Bună! Aș dori să discutăm despre comanda pentru:",
     closingEyebrow: "FĂCUT CU GRIJĂ, PENTRU VOI", closingTitle: "Povestea voastră<br><em>începe aici.</em>",
     closingText: "Pentru zile mari, gesturi mici și amintiri care rămân.", closingButton: "Înapoi la colecție",
@@ -89,6 +90,7 @@ const copy = {
     priceNote: "Az árak lejben értendők. Az űrlapos visszajelzés statisztikával opcionális; az ár nélküli modellek ára kérésre elérhető.",
     decorEyebrow: "A MEGHÍVÓN TÚL", decorTitle: "Egy gyönyörű nap,<br><em>az utolsó részletig.</em>",
     decorIntro: "Gondosan választott részletek egy ünnephez, amely igazán rólatok szól.",
+    decorDeliveryNote: "Szállítás: a feladható termékeket 20 lejért easybox automatába küldöm. A személyes kiszállítást igénylő dekorációkat Izvoru Crișului 10 km-es körzetében ingyen viszem ki; azon túl minden további kilométer 3 lej.",
     decorWhatsApp: "Írjatok WhatsAppon a rendeléshez", decorMessage: "Szia! Szeretnék érdeklődni a következő dekoráció rendeléséről:",
     closingEyebrow: "GONDOSKODÁSSAL, NEKTEK", closingTitle: "A történetetek<br><em>itt kezdődik.</em>",
     closingText: "Nagy napokra, apró gesztusokra és örök emlékekre.", closingButton: "Vissza a kollekcióhoz",
@@ -137,6 +139,7 @@ const copy = {
     priceNote: "Prices are in lei. The online response form with statistics is optional; unlisted prices are available on request.",
     decorEyebrow: "BEYOND THE INVITATION", decorTitle: "A beautiful day,<br><em>down to every detail.</em>",
     decorIntro: "Thoughtful details for a celebration that feels unmistakably yours.",
+    decorDeliveryNote: "Shipping: items that can be sent by parcel cost 20 lei to an easybox locker. For items requiring personal delivery, delivery is free within 10 km of Izvoru Crișului; each additional kilometre costs 3 lei.",
     decorWhatsApp: "Message me on WhatsApp to order", decorMessage: "Hello! I would like to discuss ordering:",
     closingEyebrow: "MADE WITH CARE, FOR YOU", closingTitle: "Your story<br><em>starts here.</em>",
     closingText: "For big days, little gestures and memories that stay.", closingButton: "Back to the collection",
@@ -167,7 +170,7 @@ const products = [
     "A fehér vagy krém belső lapot dombornyomott minta díszíti. Az írás és a boríték színét is ti választhatjátok ki. Az ár egy kis övet is tartalmaz, rajta az online meghívóhoz vezető QR-kóddal.",
     "An embossed pattern decorates the white or cream inner card. You can choose the colours of both the text and the envelope. The price includes a small band with a QR code linking to the online invitation."
   ]},
-  {name: ["Bella", "Bella", "Bella"], images: imagePaths("invitations/bella", ["WhatsApp Image 2026-12-28 at 19.14.04 (5).jpeg", "WhatsApp Image 2026-12-28 at 19.14.05.jpeg"]), price: "6,8", size: "B6", description: [
+  {name: ["Bella", "Bella", "Bella"], images: imagePaths("invitations/bella", ["WhatsApp Image 2026-12-28 at 19.14.04 (5).jpeg", "WhatsApp Image 2026-12-28 at 19.14.05.jpeg"]), price: "6,5", size: "B6", description: [
     "Un cartonaș interior cu text este însoțit de o copertă albă sau crem și legat cu o fundă. Marginile pot fi drepte sau rupte.",
     "A szöveges belső lapot fehér vagy krém külső borító és masni egészíti ki. A lapok széle lehet sima vagy tépett.",
     "A white or cream outer cover and a bow accompany the inner card carrying your text. The edges can be straight or torn."
@@ -177,7 +180,7 @@ const products = [
     "A meghívó fehér vagy krémszínű gyöngyházborításos lapból készül, a belső szín pedig választható. Kagylóminta és egy gyöngy teszi teljessé a megjelenését.",
     "This invitation is made from white or cream pearlescent paper, with an inner colour of your choice. A shell design and a pearl complete the look."
   ]},
-  {name: ["Luna", "Luna", "Luna"], images: imagePaths("invitations/luna", ["WhatsApp Image 2026-12-28 at 19.21.29.jpeg", "WhatsApp Image 2026-12-28 at 19.21.292.jpeg", "WhatsApp Image 2026-11-28 at 19.21.293.jpeg"]), price: "6,8", size: "B6", description: [
+  {name: ["Luna", "Luna", "Luna"], images: imagePaths("invitations/luna", ["WhatsApp Image 2026-12-28 at 19.21.29.jpeg", "WhatsApp Image 2026-12-28 at 19.21.292.jpeg", "WhatsApp Image 2026-11-28 at 19.21.293.jpeg"]), price: "6,5", size: "B6", description: [
     "Cartonașul interior alb sau crem are text într-o singură culoare și este însoțit de un plic floral translucid, legat cu o fundă. Puteți alege culoarea exterioară, cu excepția albului.",
     "A fehér vagy krém belső lapra egyszínű írás kerül, amelyet áttetsző, virágmintás boríték és masni egészít ki. A külső színt a fehéren kívül szabadon választhatjátok.",
     "The white or cream inner card features single-colour text and is paired with a translucent floral envelope and a bow. You can choose an outer colour other than white."
@@ -212,7 +215,7 @@ const products = [
 const extras = [
   {name: ["Ilustrație cuplu", "Rajzolt pár", "Couple illustration"], price: "50", unit: "order"},
   {name: ["Emblemă personalizată", "Különleges embléma", "Custom emblem"], price: "50", unit: "order"},
-  {name: ["Sigiliu", "Pecsét", "Wax seal"], price: "1,7"},
+  {name: ["Sigiliu", "Pecsét", "Wax seal"], price: "1,5"},
   {name: ["Hârtie sidefată", "Gyöngyházborításos lap", "Pearlescent paper"], price: "1"},
   {name: ["Scris rose gold, auriu sau argintiu", "Rose gold, arany vagy ezüst írás", "Rose gold, gold or silver lettering"], price: "2"},
   {name: ["Emblemă pe plic: auriu, argintiu sau rose gold", "Boríték embléma: arany, ezüst vagy rose gold", "Envelope emblem: gold, silver or rose gold"], price: "2"},
@@ -220,7 +223,7 @@ const extras = [
   {name: ["Model embosat din șablon", "Sablonos dombornyomott minta", "Template embossed pattern"], note: ["Pe cartonaș, plic sau ambele; dacă nu este inclus în pachet", "Lapra, borítékra vagy mindkettőre; ha nincs a csomagban", "On the card, envelope or both; if not included in the package"], price: "0,9"},
   {name: ["Plic", "Boríték", "Envelope"], note: ["Dacă nu este inclus în pachet", "Ha nincs a csomagban", "If not included in the package"], price: "2"},
   {name: ["Formular online de confirmare cu statistici", "Online visszajelzési űrlap statisztikával", "Online RSVP form with statistics"], price: "199", unit: "order"},
-  {name: ["Express: în mai puțin de o săptămână", "Expressz: egy héten belül", "Express: within one week"], price: "250", unit: "order"}
+  {name: ["Express: în mai puțin de 7 zile lucrătoare, dacă stocul permite", "Expressz: kevesebb mint 7 munkanap alatt, ha a készlet engedi", "Express: in under 7 working days, subject to availability"], price: "250", unit: "order"}
 ];
 
 const decor = [
@@ -228,7 +231,7 @@ const decor = [
   {name: ["Baloane de fum", "Füstbuborék", "Smoke bubbles"], images: imagePaths("decor/fustgep", ["WhatsApp Image 2026-12-28 at 19.55.24.jpeg"]), price: "1 000", unit: "hours8"},
   {id: "photobooth", name: ["Photobooth", "Fotófülke", "Photobooth"], images: imagePaths("decor/photobooth", ["WhatsApp Image 2026-12-28 at 19.39.27.jpeg"]), price: "1 000", unit: "hours6"},
   {name: ["Numere de masă embosate", "Dombornyomott asztalszámok", "Embossed table numbers"], images: imagePaths("decor/asztalszamok", ["WhatsApp Image 2026-12-28 at 19.14.10 (12).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (4).jpeg"]), note: ["10 lei; 25 lei cu suport", "10 lej; tartóval 25 lej", "10 lei; 25 lei with holder"], price: null, customPrice: "10 / 25"},
-  {name: ["Meniu pentru masă", "Asztali menü", "Table menu"], images: imagePaths("decor/asztalimenu", ["WhatsApp Image 2026-09-30 at 12.10.44.jpeg", "WhatsApp Image 2026-12-28 at 19.51.51.jpeg"]), price: "5,8", unit: "each"},
+  {name: ["Meniu pentru masă", "Asztali menü", "Table menu"], images: imagePaths("decor/asztalimenu", ["WhatsApp Image 2026-09-30 at 12.10.44.jpeg", "WhatsApp Image 2026-12-28 at 19.51.51.jpeg"]), price: "5,5", unit: "each"},
   {name: ["Mărturii", "Köszönőajándékok", "Wedding favours"], images: imagePaths("decor/koszonoajandek", ["WhatsApp Image 2026-12-28 at 19.42.34.jpeg"]), note: ["7,5 lei cu toate detaliile; 6 lei fără funde; 4 lei fără stickere", "7,5 lej mindennel; 6 lej masnik nélkül; 4 lej matricák nélkül", "7,5 lei with everything; 6 lei without bows; 4 lei without stickers"], price: null, customPrice: "7,5 / 6 / 4", description: [
     "Pachetul standard conține o sticluță și o pungă. Vă ofer și plicuri pentru mese, în care invitații pot pune darul de nuntă.",
     "A standard csomag egy üveget és egy szatyrot tartalmaz. Ajándékba pénzátadó borítékokat is adok az asztalokra, amelyekbe a meghívottak betehetik a nászajándékot.",
@@ -379,7 +382,7 @@ function renderDialog() {
   const size = product.size ? (Array.isArray(product.size) ? product.size[index] : product.size) : "";
   const options = extras.map((extra, i) => {
     const isIncluded = included.includes(i);
-    const unavailable = i === 9 && product.noOnline;
+    const unavailable = product.noOnline && [0, 4, 7, 9].includes(i);
     const needsSeal = i === 6 && !included.includes(2) && !chosen.has(2);
     const disabled = isIncluded || unavailable || needsSeal;
     const note = isIncluded ? translations.included : unavailable ? translations.unavailable : needsSeal ? translations.sealRequired : extra.note ? extra.note[index] : "";
