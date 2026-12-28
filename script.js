@@ -152,20 +152,20 @@ function imagePaths(folder, filenames) {
 const basicImages = imagePaths("invitations/basic", ["WhatsApp Image 2026-12-28 at 19.14.10 (13).jpeg"]);
 
 const products = [
-  {name: ["Lola", "Lola", "Lola"], images: imagePaths("invitations/lola", ["WhatsApp Image 2026-12-28 at 19.14.05 (1).jpeg", "WhatsApp Image 2026-11-28 at 19.14.05 (2).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10.jpeg"]), price: "6,8", size: ["Mai mic decât A4", "A4-nél kisebb", "Smaller than A4"], description: [
+  {name: ["Lola", "Lola", "Lola"], images: imagePaths("invitations/lola", ["WhatsApp Image 2026-12-28 at 19.14.05 (1).jpeg", "WhatsApp Image 2026-11-28 at 19.14.05 (2).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10.jpeg"]), price: "6,5", size: ["Mai mic decât A4", "A4-nél kisebb", "Smaller than A4"], description: [
     "Invitația pliată este realizată din hârtie albă sau crem, cu margini drepte sau rupte. Alegeți culoarea textului, iar un sigiliu auriu completează designul.",
     "A hajtott meghívó fehér vagy krém lapból készül, sima vagy tépett széllel. Az írás színét ti választjátok, a megjelenést arany pecsét teszi teljessé.",
     "This folded invitation is made from white or cream paper, with straight or torn edges. Choose the colour of the text, and a gold seal completes the design."
   ]},
-  {name: ["Daisy", "Daisy", "Daisy"], images: imagePaths("invitations/daisy", ["WhatsApp Image 2026-12-28 at 19.14.10 (7).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (8).jpeg"]), price: "6,8", size: ["Mai mic decât A4", "A4-nél kisebb", "Smaller than A4"], description: [
+  {name: ["Daisy", "Daisy", "Daisy"], images: imagePaths("invitations/daisy", ["WhatsApp Image 2026-12-28 at 19.14.10 (7).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (8).jpeg"]), price: "6,5", size: ["Mai mic decât A4", "A4-nél kisebb", "Smaller than A4"], description: [
     "Invitația este pliată din hârtie albă sau crem, cu text într-o singură culoare și margini drepte sau rupte. O banderolă și o emblemă pe verso completează modelul.",
     "A fehér vagy krém lapból hajtott meghívót egyszínű írás és sima vagy tépett szélek jellemzik. Pánt fogja össze, amelynek hátoldalán embléma kap helyet.",
     "Folded from white or cream paper, this invitation has single-colour text and a choice of straight or torn edges. A band holds it together, with an emblem on the reverse."
   ]},
-  {name: ["Sissi", "Sissi", "Sissi"], images: imagePaths("invitations/sissi", ["WhatsApp Image 2026-12-28 at 19.17.03.jpeg", "WhatsApp Image 2026-12-28 at 19.17.04.jpeg", "WhatsApp Image 2026-12-28 at 19.17.04 (6).jpeg"]), price: "5,9", size: "A6", description: [
-    "Cartonașul interior alb sau crem este decorat cu un model embosat. Puteți alege atât culoarea textului, cât și pe cea a plicului.",
-    "A fehér vagy krém belső lapot dombornyomott minta díszíti. Az írás és a boríték színét is ti választhatjátok ki.",
-    "An embossed pattern decorates the white or cream inner card. You can choose the colours of both the text and the envelope."
+  {name: ["Sissi", "Sissi", "Sissi"], images: imagePaths("invitations/sissi", ["WhatsApp Image 2026-12-28 at 19.17.03.jpeg", "WhatsApp Image 2026-12-28 at 19.17.04.jpeg", "WhatsApp Image 2026-12-28 at 19.17.04 (6).jpeg"]), price: "5,7", size: "A6", description: [
+    "Cartonașul interior alb sau crem este decorat cu un model embosat. Puteți alege atât culoarea textului, cât și pe cea a plicului. Prețul include o banderolă cu un cod QR către invitația online.",
+    "A fehér vagy krém belső lapot dombornyomott minta díszíti. Az írás és a boríték színét is ti választhatjátok ki. Az ár egy kis övet is tartalmaz, rajta az online meghívóhoz vezető QR-kóddal.",
+    "An embossed pattern decorates the white or cream inner card. You can choose the colours of both the text and the envelope. The price includes a small band with a QR code linking to the online invitation."
   ]},
   {name: ["Bella", "Bella", "Bella"], images: imagePaths("invitations/bella", ["WhatsApp Image 2026-12-28 at 19.14.04 (5).jpeg", "WhatsApp Image 2026-12-28 at 19.14.05.jpeg"]), price: "6,8", size: "B6", description: [
     "Un cartonaș interior cu text este însoțit de o copertă albă sau crem și legat cu o fundă. Marginile pot fi drepte sau rupte.",
@@ -192,17 +192,17 @@ const products = [
     "A fehér vagy krém belső lap tetejét masni díszíti. A körkivágásos boríték színét ti választhatjátok ki.",
     "A bow decorates the top of the white or cream inner card. The circle-cut envelope comes in a colour of your choice."
   ]},
-  {name: ["Lili", "Lili", "Lili"], images: imagePaths("invitations/lili", ["WhatsApp Image 2026-12-28 at 19.14.10 (9).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (11).jpeg", "WhatsApp Image 2026-12-28 at 19.17.04 (3).jpeg", "WhatsApp Image 2026-11-28 at 19.17.04 (4).jpeg"]), price: "4,9", size: "A6", description: [
+  {name: ["Lili", "Lili", "Lili"], images: imagePaths("invitations/lili", ["WhatsApp Image 2026-12-28 at 19.14.10 (9).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (11).jpeg", "WhatsApp Image 2026-12-28 at 19.17.04 (3).jpeg", "WhatsApp Image 2026-11-28 at 19.17.04 (4).jpeg"]), price: "4,5", size: "A6", description: [
     "Invitația este realizată din hârtie albă sau crem și este completată de o fundă în culoarea aleasă de voi.",
     "A meghívó fehér vagy krém lapból készül, és egy általatok választott színű masni egészíti ki.",
     "This invitation is made from white or cream paper and finished with a bow in your chosen colour."
   ]},
-  {name: ["Basic A6", "Basic A6", "Basic A6"], images: basicImages, price: "3,9", size: "A6", noOnline: true, description: [
+  {name: ["Basic A6", "Basic A6", "Basic A6"], images: basicImages, price: "4", size: "A6", noOnline: true, description: [
     "Imprim modelul vostru pe hârtie albă sau crem și îl completez cu un plic.",
     "A saját mintátokat fehér vagy krém lapra nyomtatom, és borítékkal együtt adom át.",
     "I print your own design on white or cream paper and pair it with an envelope."
   ]},
-  {name: ["Basic B6", "Basic B6", "Basic B6"], images: basicImages, price: "4,6", size: "B6", noOnline: true, description: [
+  {name: ["Basic B6", "Basic B6", "Basic B6"], images: basicImages, price: "5", size: "B6", noOnline: true, description: [
     "Imprim modelul vostru pe hârtie albă sau crem și îl completez cu un plic.",
     "A saját mintátokat fehér vagy krém lapra nyomtatom, és borítékkal együtt adom át.",
     "I print your own design on white or cream paper and pair it with an envelope."
@@ -333,9 +333,9 @@ function productGallery(product, translations, index) {
   return `<div class="dialog-image product-gallery" role="group" aria-label="${product.name[index]} — ${translations.gallery}">
     <div class="gallery-stage"><img src="${images[currentPhoto]}" alt="${product.name[index]} — ${translations.photoLabel} ${currentPhoto + 1}"></div>
     ${images.length > 1 ? `<div class="gallery-controls">
-      <button type="button" data-gallery-step="-1">${translations.previousPhoto}</button>
+      <button type="button" data-gallery-step="-1" aria-label="${translations.previousPhoto}"><span class="gallery-chevron gallery-chevron-prev" aria-hidden="true"></span></button>
       <span class="gallery-count" aria-live="polite">${currentPhoto + 1} / ${images.length}</span>
-      <button type="button" data-gallery-step="1">${translations.nextPhoto}</button>
+      <button type="button" data-gallery-step="1" aria-label="${translations.nextPhoto}"><span class="gallery-chevron gallery-chevron-next" aria-hidden="true"></span></button>
     </div>` : ""}
   </div>`;
 }
@@ -385,7 +385,6 @@ function renderDialog() {
     const note = isIncluded ? translations.included : unavailable ? translations.unavailable : needsSeal ? translations.sealRequired : extra.note ? extra.note[index] : "";
     return `<label class="addon">
       <input type="checkbox" data-extra="${i}" ${chosen.has(i) ? "checked" : ""} ${disabled ? "disabled" : ""}>
-      ${media(extra, "addon-thumb", translations.photoSoon, false)}
       <span class="addon-name">${extra.name[index]}${note ? `<small>${note}</small>` : ""}</span>
       <span class="addon-price">${isIncluded ? "—" : `${extra.price} lei`}${!isIncluded ? `<small>${translations[extra.unit || "each"]}</small>` : ""}</span>
     </label>`;
