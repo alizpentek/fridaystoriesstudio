@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#655b2f">
+  <meta name="description" content="Friday Stories Studio Wedding Stationery">
+  <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="favicon.png">
+  <meta property="og:type" content="website"><meta property="og:title" content="Friday Stories Studio | Wedding Stationery">
+  <meta property="og:description" content="Friday Stories Studio Wedding Stationery"><meta property="og:image" content="https://fridaystoriesstudio.com/social-preview.png">
+  <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Friday Stories Studio logo">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Friday Stories Studio | Wedding Stationery">
+  <meta name="twitter:description" content="Friday Stories Studio Wedding Stationery"><meta name="twitter:image" content="https://fridaystoriesstudio.com/social-preview.png">
+  <title>Invitații de nuntă | Friday Stories Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css"><script src="language.js" defer></script><script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header" id="site-header"></header>
+  <main>
+    <noscript><p class="noscript">Acest catalog are nevoie de JavaScript. / A katalógushoz JavaScript szükséges. / This catalogue requires JavaScript.</p></noscript>
+    <section class="collection section" id="collection">
+      <div class="section-heading">
+        <div><p class="eyebrow"><span class="dot"></span><span data-i18n="collectionEyebrow">COLECȚIA DE INVITAȚII</span></p><h1 data-i18n-html="collectionTitle">Prima impresie,<br><em>pentru totdeauna.</em></h1></div>
+        <div class="heading-aside"><p data-i18n="collectionIntro">Găsiți invitația care spune povestea voastră.</p></div>
+      </div>
+      <div class="invitation-intro">
+        <div>
+          <h2 data-i18n="handmadeTitle">Fiecare invitație este lucrată de mână</h2>
+          <p data-i18n="handmadeText">Aveți o idee sau doriți o modificare care nu apare pe site? Scrieți-ne și vom discuta împreună detaliile.</p>
+        </div>
+        <div>
+          <p data-i18n="customOrderText">Invitațiile sunt personalizate și nu pot fi comandate direct de pe site. Calculatorul oferă o estimare; detaliile și comanda se stabilesc după o discuție pe WhatsApp.</p>
+          <a class="button button-dark" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer"><span data-i18n="customOrderCta">Scrieți-ne pe WhatsApp</span><span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="included-banner"><span aria-hidden="true">✳</span><div><strong data-i18n="includedTitle">Mai mult decât o invitație pe hârtie</strong><p data-i18n="includedBenefit">Invitația pe hârtie poate rămâne simplă și elegantă, iar cea online poate cuprinde toate detaliile zilei.</p><p data-i18n="includedDescription">Designul și invitația online cu răspuns telefonic sunt incluse, cu excepția modelelor Basic cu design propriu. Formularul de răspuns cu statistici pentru voi este opțional: 199 lei / comandă.</p><a href="online.html" data-page-link="online.html" data-i18n="includedLink">Descoperă invitația online ↗</a></div></div>
+      <div class="product-grid" id="product-grid"></div>
+      <p class="pricing-note"><span>✳</span> <span data-i18n="priceNote">Prețurile sunt în lei.</span></p>
+      <section class="custom-inquiry" aria-labelledby="custom-inquiry-title">
+        <div>
+          <h2 id="custom-inquiry-title" data-i18n="customQuoteTitle">Nu ați găsit invitația potrivită?</h2>
+          <p data-i18n="customQuoteIntro">Povestiți-ne ce vă imaginați și cereți o estimare personalizată pe WhatsApp.</p>
+          <p data-i18n="customDesignFee">Dacă nu aveți un model pregătit, vă pot propune modele după propria mea viziune. Consultanța costă 50 lei, sumă scăzută din prețul final dacă plasați comanda la mine. Dacă mergeți la alt furnizor cu modelul pregătit de mine, suma nu se rambursează.</p>
+        </div>
+        <form id="custom-inquiry-form" action="https://wa.me/40770126599" method="get" target="_blank" rel="noopener noreferrer">
+          <div class="quote-field custom-message-field">
+            <label for="custom-message" data-i18n="customMessageLabel">Descrieți ideea și numărul dorit de invitații</label>
+            <textarea id="custom-message" rows="5" required aria-describedby="custom-quantity-help"></textarea>
+            <small id="custom-quantity-help" data-i18n="minimum">Comanda minimă este de 30 de bucăți.</small>
+          </div>
+          <input type="hidden" name="text" id="custom-whatsapp-text">
+          <button class="button button-dark" type="submit"><span data-i18n="customQuoteButton">Cereți o estimare pe WhatsApp</span><span aria-hidden="true">↗</span></button>
+          <p class="selection-note" data-i18n="whatsappNote">Se deschide WhatsApp cu mesajul pregătit; îl puteți verifica înainte de trimitere.</p>
+        </form>
+      </section>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+  <dialog class="product-dialog" id="product-dialog" aria-labelledby="dialog-title">
+    <div class="dialog-shell"><button class="dialog-close" type="button" data-i18n-aria="close" aria-label="Închide">×</button><div id="dialog-content"></div></div>
+  </dialog>
+</body>
+</html>
