@@ -218,7 +218,7 @@ const extras = [
   {name: ["Emblemă pe plic: auriu, argintiu sau rose gold", "Boríték embléma: arany, ezüst vagy rose gold", "Envelope emblem: gold, silver or rose gold"], price: "2"},
   {name: ["Floare uscată", "Szárított virág", "Dried flower"], note: ["Doar împreună cu un sigiliu", "Csak pecséttel együtt", "Only with a wax seal"], price: "0,9"},
   {name: ["Model embosat din șablon", "Sablonos dombornyomott minta", "Template embossed pattern"], note: ["Pe cartonaș, plic sau ambele; dacă nu este inclus în pachet", "Lapra, borítékra vagy mindkettőre; ha nincs a csomagban", "On the card, envelope or both; if not included in the package"], price: "0,9"},
-  {name: ["Plic", "Boríték", "Envelope"], note: ["Dacă nu este inclus în pachet", "Ha nincs a csomagban", "If not included in the package"], price: "2,5"},
+  {name: ["Plic", "Boríték", "Envelope"], note: ["Dacă nu este inclus în pachet", "Ha nincs a csomagban", "If not included in the package"], price: "2"},
   {name: ["Formular online de confirmare cu statistici", "Online visszajelzési űrlap statisztikával", "Online RSVP form with statistics"], price: "199", unit: "order"},
   {name: ["Express: în mai puțin de o săptămână", "Expressz: egy héten belül", "Express: within one week"], price: "250", unit: "order"}
 ];
