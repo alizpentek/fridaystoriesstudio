@@ -5,26 +5,22 @@ const copy = {
     categoriesEyebrow: "DESCOPERIȚI", categoriesTitle: "De unde<br><em>începem?</em>", categoriesIntro: "De la prima invitație la ultimele detalii ale zilei, alegeți ce vi se potrivește.",
     categoryInvitations: "Invitații de nuntă", categoryInvitationsText: "Modele personalizate, pe hârtie și online.", categoryDecor: "Decor de eveniment", categoryDecorText: "Detalii pentru o zi care vă reprezintă.",
     categoryOnline: "Invitații online", categoryOnlineText: "Povestea și detaliile voastre, ușor de împărtășit.",
-    categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Păstrați momentele vesele alături de invitați.", viewPhotobooth: "Descoperă photobooth-ul ↗",
-    viewInvitations: "Descoperă invitațiile ↗", viewDecor: "Descoperă decorul ↗", viewOnline: "Descoperă invitația online ↗",
-    categoryFreebies: "Freebies", categoryFreebiesText: "Resurse gratuite, în curând.", viewFreebies: "Descoperă freebies ↗",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Detalii pentru domnișoarele de onoare, în curând.", viewBridesmaids: "Descoperă Bridesmaids Special ↗",
-    homeStoryEyebrow: "POVESTEA NOASTRĂ", homeStoryTitle: "Povestea voastră,<br><em>în fiecare detaliu.</em>", homeStoryText: "De la prima invitație la ziua cea mare, suntem alături de voi pentru ca fiecare detaliu să vă reprezinte.", homeAboutLink: "Descoperă povestea noastră",
-    handmadeTitle: "Fiecare invitație este lucrată de mână",
-    handmadeText: "Aveți o idee sau doriți o modificare care nu apare pe site? Scrieți-ne și vom discuta împreună detaliile.",
-    customOrderText: "Invitațiile sunt personalizate și nu pot fi comandate direct de pe site. Calculatorul oferă o estimare; detaliile și comanda se stabilesc după o discuție pe WhatsApp.",
-    customOrderCta: "Scrieți-ne pe WhatsApp",
+    categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Păstrați momentele vesele alături de invitați.", viewPhotobooth: "Descoperă photobooth-ul",
+    viewInvitations: "Descoperă invitațiile", viewDecor: "Descoperă decorul", viewOnline: "Descoperă invitația online",
+    categoryFreebies: "Freebies", categoryFreebiesText: "Resurse gratuite de descărcat și imprimat.", viewFreebies: "Descoperă freebies",
+    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Un cadou pentru domnișoarele de onoare.", viewBridesmaids: "Descoperă Bridesmaids Special",
+    homeStoryEyebrow: "POVESTEA MEA", homeStoryTitle: "Povestea voastră,<br><em>în fiecare detaliu.</em>", homeStoryText: "De la prima invitație la ziua cea mare, sunt alături de voi pentru ca fiecare detaliu să vă reprezinte.", homeAboutLink: "Descoperă povestea mea",
     customQuoteTitle: "Nu ați găsit invitația potrivită?",
-    customQuoteIntro: "Povestiți-ne ce vă imaginați și cereți o estimare personalizată pe WhatsApp.",
+    customQuoteIntro: "Povestiți-mi ce vă imaginați și cereți o estimare personalizată pe WhatsApp.",
     customDesignFee: "Dacă nu aveți un model pregătit, vă pot propune modele după propria mea viziune. Consultanța costă 50 lei, sumă scăzută din prețul final dacă plasați comanda la mine. Dacă mergeți la alt furnizor cu modelul pregătit de mine, suma nu se rambursează.",
     customMessageLabel: "Descrieți ideea și numărul dorit de invitații",
     customMessageRequired: "Descrieți ideea voastră înainte de a continua.",
     customQuoteButton: "Cereți o estimare pe WhatsApp",
     customQuoteMessage: "Bună! Aș dori o estimare pentru o invitație personalizată:",
-    includedTitle: "Mai mult decât o invitație pe hârtie", includedBenefit: "Invitația pe hârtie poate rămâne simplă și elegantă, iar cea online poate cuprinde toate detaliile zilei.", includedDescription: "Designul și invitația online cu răspuns telefonic sunt incluse, cu excepția modelelor Basic cu design propriu. Formularul de răspuns cu statistici pentru voi este opțional: 199 lei / comandă.", includedLink: "Descoperă invitația online ↗",
+    includedLink: "Descoperă invitația online",
     includedDesign: "Design și invitație online cu răspuns telefonic incluse", basicDesign: "Design propriu; invitația online nu este inclusă",
-    collectionIntro: "De la simplu și clasic la detalii deosebite — găsiți invitația care spune povestea voastră.",
-    heroImageAlt: "O persoană ține decorațiuni florale de nuntă", photoSoon: "Fotografie în curând",
+    collectionIntro: "Invitația pe hârtie, lucrată manual, poate rămâne simplă și elegantă, iar cea online poate cuprinde toate detaliile. Designul și invitația online cu răspuns telefonic sunt incluse, cu excepția modelelor Basic.",
+    heroImageAlt: "O persoană ține decorațiuni florale de nuntă", photoSoon: "Fotografie indisponibilă",
     gallery: "Galerie foto", previousPhoto: "Fotografia anterioară", nextPhoto: "Fotografia următoare", photoLabel: "fotografia",
     viewProduct: "Vezi invitația", viewDecorProduct: "Vezi detaliile", close: "Închide", chooseExtras: "Personalizează invitația",
     extrasHelp: "Alegeți detaliile dorite. Prețurile sunt afișate pentru fiecare opțiune.",
@@ -45,7 +41,7 @@ const copy = {
     priceNote: "Prețurile sunt în lei. Formularul online cu statistici este opțional; modelele fără preț afișat sunt la cerere.",
     decorEyebrow: "DINCOLO DE INVITAȚIE", decorTitle: "O zi frumoasă,<br><em>până la ultimul detaliu.</em>",
     decorIntro: "Detalii alese cu grijă pentru o sărbătoare care se simte cu adevărat a voastră.",
-    decorWhatsApp: "Scrieți-ne pe WhatsApp pentru comandă", decorMessage: "Bună! Aș dori să discutăm despre comanda pentru:",
+    decorWhatsApp: "Scrieți-mi pe WhatsApp pentru comandă", decorMessage: "Bună! Aș dori să discutăm despre comanda pentru:",
     closingEyebrow: "FĂCUT CU GRIJĂ, PENTRU VOI", closingTitle: "Povestea voastră<br><em>începe aici.</em>",
     closingText: "Pentru zile mari, gesturi mici și amintiri care rămân.", closingButton: "Înapoi la colecție",
     onRequest: "La cerere", online: "Design + online incluse", noOnline: "Design propriu, fără online inclus", order: "/ comandă",
@@ -57,15 +53,11 @@ const copy = {
     categoriesEyebrow: "FEDEZZÉTEK FEL", categoriesTitle: "Mivel<br><em>kezdjük?</em>", categoriesIntro: "Az első meghívótól a nagy nap utolsó részletéig — válasszátok ki, amire szükségetek van.",
     categoryInvitations: "Esküvői meghívók", categoryInvitationsText: "Személyes meghívók papíron és online.", categoryDecor: "Esküvői dekor", categoryDecorText: "Részletek egy ünnephez, amely rólatok szól.",
     categoryOnline: "Online meghívók", categoryOnlineText: "Történetetek és a nagy nap részletei, könnyen megosztható formában.",
-    categoryPhotobooth: "Fotófülke", categoryPhotoboothText: "Örökítsétek meg a vidám pillanatokat a vendégekkel.", viewPhotobooth: "Nézzétek meg a fotófülkét ↗",
-    viewInvitations: "Nézzétek meg a meghívókat ↗", viewDecor: "Fedezzétek fel a dekort ↗", viewOnline: "Ismerjétek meg az online meghívót ↗",
-    categoryFreebies: "Freebies", categoryFreebiesText: "Ingyenes anyagok, hamarosan.", viewFreebies: "Fedezzétek fel az ingyenes anyagokat ↗",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Különlegességek koszorúslányoknak, hamarosan.", viewBridesmaids: "Nézzétek meg a Bridesmaids Specialt ↗",
-    homeStoryEyebrow: "A TÖRTÉNETÜNK", homeStoryTitle: "A történetetek,<br><em>minden részletben.</em>", homeStoryText: "Az első meghívótól a nagy napig mellettetek vagyunk, hogy minden részlet igazán rólatok szóljon.", homeAboutLink: "Ismerjetek meg minket",
-    handmadeTitle: "Minden meghívónk kézzel készül",
-    handmadeText: "Más ötletetek van, vagy olyan módosítást szeretnétek, amely nem szerepel az oldalon? Írjatok nekünk, és egyeztessünk a részletekről!",
-    customOrderText: "Meghívóink személyre szabottak, ezért közvetlenül az oldalon nem rendelhetők meg. A kalkulátor becslést ad; a részleteket és a rendelést előzetesen WhatsAppon beszéljük meg.",
-    customOrderCta: "Írjatok nekünk WhatsAppon",
+    categoryPhotobooth: "Fotófülke", categoryPhotoboothText: "Örökítsétek meg a vidám pillanatokat a vendégekkel.", viewPhotobooth: "Nézzétek meg a fotófülkét",
+    viewInvitations: "Nézzétek meg a meghívókat", viewDecor: "Fedezzétek fel a dekort", viewOnline: "Ismerjétek meg az online meghívót",
+    categoryFreebies: "Freebies", categoryFreebiesText: "Ingyenesen letölthető és nyomtatható anyagok.", viewFreebies: "Fedezzétek fel az ingyenes anyagokat",
+    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Ajándék a koszorúslányoknak.", viewBridesmaids: "Nézzétek meg a Bridesmaids Specialt",
+    homeStoryEyebrow: "A TÖRTÉNETEM", homeStoryTitle: "A történetetek,<br><em>minden részletben.</em>", homeStoryText: "Az első meghívótól a nagy napig mellettetek vagyok, hogy minden részlet igazán rólatok szóljon.", homeAboutLink: "Ismerjetek meg engem",
     customQuoteTitle: "Nem találtátok meg az igazit?",
     customQuoteIntro: "Meséljétek el, milyen meghívót képzeltetek el, és kérjetek egyedi árbecslést WhatsAppon.",
     customDesignFee: "Ha nincs kész mintátok, a saját elképzelésem alapján mutatok nektek mintákat. Az egyeztetés díja 50 lej, amelyet levonok a végösszegből, ha nálam rendeltek. Ha az általam készített mintával más szolgáltatóhoz fordultok, a díjat nem térítem vissza.",
@@ -73,13 +65,13 @@ const copy = {
     customMessageRequired: "A folytatáshoz írjátok le az ötleteteket.",
     customQuoteButton: "Árbecslést kérek WhatsAppon",
     customQuoteMessage: "Szia! Egyedi meghívóhoz szeretnék árbecslést kérni:",
-    includedTitle: "Több, mint egy papírmeghívó", includedBenefit: "A papírmeghívó letisztult és elegáns maradhat, az online meghívón pedig a nagy nap minden fontos részlete helyet kaphat.", includedDescription: "A tervezést és a telefonos visszajelzésű online meghívót az ár tartalmazza, kivéve a saját mintás Basic modelleket. Az űrlapos visszajelzés és a nektek szóló összesítő statisztika opcionális: 199 lej / rendelés.", includedLink: "Ismerjétek meg az online meghívót ↗",
+    includedLink: "Ismerjétek meg az online meghívót",
     includedDesign: "A tervezés és a telefonos visszajelzésű online meghívó benne van az árban", basicDesign: "Saját minta; online meghívót az ár nem tartalmaz",
-    collectionIntro: "Az egyszerű klasszikusoktól a különleges részletekig — találjátok meg a meghívót, amely rólatok mesél.",
-    heroImageAlt: "Egy ember virágos esküvői dekorációkat tart a kezében", photoSoon: "Fotó hamarosan",
+    collectionIntro: "A kézzel készült papírmeghívó letisztult és elegáns maradhat, az online meghívón pedig minden fontos részlet elfér. A tervezés és a telefonos visszajelzésű online meghívó az árban van, a Basic modellek kivételével.",
+    heroImageAlt: "Egy ember virágos esküvői dekorációkat tart a kezében", photoSoon: "Fotó nem elérhető",
     gallery: "Képgaléria", previousPhoto: "Előző kép", nextPhoto: "Következő kép", photoLabel: "kép",
     viewProduct: "Meghívó megtekintése", viewDecorProduct: "Részletek megtekintése", close: "Bezárás", chooseExtras: "Szabjátok személyre",
-    extrasHelp: "Válasszátok ki a kívánt részleteket. Az opciók árait külön tüntetjük fel.",
+    extrasHelp: "Válasszátok ki a kívánt részleteket. Az opciók árait külön tüntetem fel.",
     selectionNote: "A kalkuláció nem megrendelés; a részleteket WhatsAppon egyeztetjük.",
     selected: "kiválasztott opció", included: "A modell tartalmazza", unavailable: "Ehhez a modellhez nem elérhető",
     sealRequired: "Előbb válasszatok pecsétet",
@@ -109,26 +101,22 @@ const copy = {
     categoriesEyebrow: "EXPLORE", categoriesTitle: "Where shall<br><em>we begin?</em>", categoriesIntro: "From the first invitation to the finishing touches, choose what feels right for your day.",
     categoryInvitations: "Wedding invitations", categoryInvitationsText: "Personal invitations, on paper and online.", categoryDecor: "Wedding décor", categoryDecorText: "Thoughtful details for a day that feels like you.",
     categoryOnline: "Online invitations", categoryOnlineText: "Your story and your day's details, easy to share.",
-    categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Capture joyful moments with your guests.", viewPhotobooth: "Discover the photobooth ↗",
-    viewInvitations: "Explore invitations ↗", viewDecor: "Explore décor ↗", viewOnline: "Discover online invitations ↗",
-    categoryFreebies: "Freebies", categoryFreebiesText: "Free resources, coming soon.", viewFreebies: "Explore freebies ↗",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Something for your bridesmaids, coming soon.", viewBridesmaids: "Discover Bridesmaids Special ↗",
-    homeStoryEyebrow: "OUR STORY", homeStoryTitle: "Your story,<br><em>in every detail.</em>", homeStoryText: "From your first invitation to the big day, we are here to make each detail feel like you.", homeAboutLink: "Get to know us",
-    handmadeTitle: "Every invitation is handmade",
-    handmadeText: "Have an idea or a change in mind that you don't see on the site? Get in touch and we'll discuss the details together.",
-    customOrderText: "Our invitations are personalised, so they cannot be ordered directly through the website. The calculator provides an estimate; we'll discuss the details and your order on WhatsApp first.",
-    customOrderCta: "Message us on WhatsApp",
+    categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Capture joyful moments with your guests.", viewPhotobooth: "Discover the photobooth",
+    viewInvitations: "Explore invitations", viewDecor: "Explore décor", viewOnline: "Discover online invitations",
+    categoryFreebies: "Freebies", categoryFreebiesText: "Free resources to download and print.", viewFreebies: "Explore freebies",
+    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "A gift for your bridesmaids.", viewBridesmaids: "Discover Bridesmaids Special",
+    homeStoryEyebrow: "MY STORY", homeStoryTitle: "Your story,<br><em>in every detail.</em>", homeStoryText: "From your first invitation to the big day, I'm here to make each detail feel like you.", homeAboutLink: "Get to know me",
     customQuoteTitle: "Haven't found the right invitation?",
-    customQuoteIntro: "Tell us what you have in mind and request a personalised estimate on WhatsApp.",
+    customQuoteIntro: "Tell me what you have in mind and request a personalised estimate on WhatsApp.",
     customDesignFee: "If you do not have a ready design, I can suggest designs based on my own creative vision. The consultation costs 50 lei, which is deducted from the final price if you order from me. If you take the design I prepared to another provider, the fee will not be refunded.",
     customMessageLabel: "Describe your idea and the number of invitations you need",
     customMessageRequired: "Please describe your idea before continuing.",
     customQuoteButton: "Request an estimate on WhatsApp",
     customQuoteMessage: "Hello! I would like an estimate for a custom invitation:",
-    includedTitle: "More than a paper invitation", includedBenefit: "Your paper invitation can stay simple and elegant, while the online invitation has room for all the important details of your day.", includedDescription: "Design and an online invitation with phone RSVP are included, except for the Basic designs using your own artwork. An RSVP form with a statistics summary for you is optional: 199 lei per order.", includedLink: "Discover the online invitation ↗",
+    includedLink: "Discover the online invitation",
     includedDesign: "Design and an online invitation with phone RSVP included", basicDesign: "Your own artwork; online invitation not included",
-    collectionIntro: "From simple classics to thoughtful details — find the invitation that tells your story.",
-    heroImageAlt: "A person holding floral wedding decorations", photoSoon: "Photograph coming soon",
+    collectionIntro: "Your handmade paper invitation can stay simple and elegant, while the online invitation holds all the important details. Design and an online invitation with phone RSVP are included, except for Basic designs.",
+    heroImageAlt: "A person holding floral wedding decorations", photoSoon: "Photo unavailable",
     gallery: "Photo gallery", previousPhoto: "Previous photo", nextPhoto: "Next photo", photoLabel: "photo",
     viewProduct: "View invitation", viewDecorProduct: "View details", close: "Close", chooseExtras: "Make it your own",
     extrasHelp: "Choose the details you love. Prices are shown for each option.",
@@ -149,7 +137,7 @@ const copy = {
     priceNote: "Prices are in lei. The online response form with statistics is optional; unlisted prices are available on request.",
     decorEyebrow: "BEYOND THE INVITATION", decorTitle: "A beautiful day,<br><em>down to every detail.</em>",
     decorIntro: "Thoughtful details for a celebration that feels unmistakably yours.",
-    decorWhatsApp: "Message us on WhatsApp to order", decorMessage: "Hello! I would like to discuss ordering:",
+    decorWhatsApp: "Message me on WhatsApp to order", decorMessage: "Hello! I would like to discuss ordering:",
     closingEyebrow: "MADE WITH CARE, FOR YOU", closingTitle: "Your story<br><em>starts here.</em>",
     closingText: "For big days, little gestures and memories that stay.", closingButton: "Back to the collection",
     onRequest: "On request", online: "Design + online included", noOnline: "Own artwork, online not included", order: "/ order",
@@ -185,8 +173,8 @@ const products = [
     "A white or cream outer cover and a bow accompany the inner card carrying your text. The edges can be straight or torn."
   ]},
   {name: ["Maya", "Maya", "Maya"], images: imagePaths("invitations/maya", ["WhatsApp Image 2026-12-28 at 19.14.10 (14).jpeg", "WhatsApp Image 2026-12-28 at 19.34.28.jpeg"]), price: "8,8", size: "", description: [
-    "Invitația este realizată din hârtie perlată albă sau crem, cu interior în culoarea aleasă de voi. Un model cu scoică și o perlă completează designul.",
-    "A meghívó fehér vagy krém perlát lapból készül, a belső szín pedig választható. Kagylóminta és egy gyöngy teszi teljessé a megjelenését.",
+    "Invitația este realizată din hârtie sidefată albă sau crem, cu interior în culoarea aleasă de voi. Un model cu scoică și o perlă completează designul.",
+    "A meghívó fehér vagy krémszínű gyöngyházborításos lapból készül, a belső szín pedig választható. Kagylóminta és egy gyöngy teszi teljessé a megjelenését.",
     "This invitation is made from white or cream pearlescent paper, with an inner colour of your choice. A shell design and a pearl complete the look."
   ]},
   {name: ["Luna", "Luna", "Luna"], images: imagePaths("invitations/luna", ["WhatsApp Image 2026-12-28 at 19.21.29.jpeg", "WhatsApp Image 2026-12-28 at 19.21.292.jpeg", "WhatsApp Image 2026-11-28 at 19.21.293.jpeg"]), price: "6,8", size: "B6", description: [
@@ -210,14 +198,14 @@ const products = [
     "This invitation is made from white or cream paper and finished with a bow in your chosen colour."
   ]},
   {name: ["Basic A6", "Basic A6", "Basic A6"], images: basicImages, price: "3,9", size: "A6", noOnline: true, description: [
-    "Imprimăm modelul vostru pe hârtie albă sau crem și îl completăm cu un plic.",
-    "A saját mintátokat fehér vagy krém lapra nyomtatjuk, és borítékkal együtt adjuk át.",
-    "We print your own design on white or cream paper and pair it with an envelope."
+    "Imprim modelul vostru pe hârtie albă sau crem și îl completez cu un plic.",
+    "A saját mintátokat fehér vagy krém lapra nyomtatom, és borítékkal együtt adom át.",
+    "I print your own design on white or cream paper and pair it with an envelope."
   ]},
   {name: ["Basic B6", "Basic B6", "Basic B6"], images: basicImages, price: "4,6", size: "B6", noOnline: true, description: [
-    "Imprimăm modelul vostru pe hârtie albă sau crem și îl completăm cu un plic.",
-    "A saját mintátokat fehér vagy krém lapra nyomtatjuk, és borítékkal együtt adjuk át.",
-    "We print your own design on white or cream paper and pair it with an envelope."
+    "Imprim modelul vostru pe hârtie albă sau crem și îl completez cu un plic.",
+    "A saját mintátokat fehér vagy krém lapra nyomtatom, és borítékkal együtt adom át.",
+    "I print your own design on white or cream paper and pair it with an envelope."
   ]}
 ];
 
@@ -225,7 +213,7 @@ const extras = [
   {name: ["Ilustrație cuplu", "Rajzolt pár", "Couple illustration"], price: "50", unit: "order"},
   {name: ["Emblemă personalizată", "Különleges embléma", "Custom emblem"], price: "50", unit: "order"},
   {name: ["Sigiliu", "Pecsét", "Wax seal"], price: "1,7"},
-  {name: ["Hârtie perlată", "Perlát lap", "Pearlescent paper"], price: "1"},
+  {name: ["Hârtie sidefată", "Gyöngyházborításos lap", "Pearlescent paper"], price: "1"},
   {name: ["Scris rose gold, auriu sau argintiu", "Rose gold, arany vagy ezüst írás", "Rose gold, gold or silver lettering"], price: "2"},
   {name: ["Emblemă pe plic: auriu, argintiu sau rose gold", "Boríték embléma: arany, ezüst vagy rose gold", "Envelope emblem: gold, silver or rose gold"], price: "2"},
   {name: ["Floare uscată", "Szárított virág", "Dried flower"], note: ["Doar împreună cu un sigiliu", "Csak pecséttel együtt", "Only with a wax seal"], price: "0,9"},
@@ -242,9 +230,9 @@ const decor = [
   {name: ["Numere de masă embosate", "Dombornyomott asztalszámok", "Embossed table numbers"], images: imagePaths("decor/asztalszamok", ["WhatsApp Image 2026-12-28 at 19.14.10 (12).jpeg", "WhatsApp Image 2026-12-28 at 19.14.10 (4).jpeg"]), note: ["10 lei; 25 lei cu suport", "10 lej; tartóval 25 lej", "10 lei; 25 lei with holder"], price: null, customPrice: "10 / 25"},
   {name: ["Meniu pentru masă", "Asztali menü", "Table menu"], images: imagePaths("decor/asztalimenu", ["WhatsApp Image 2026-09-30 at 12.10.44.jpeg", "WhatsApp Image 2026-12-28 at 19.51.51.jpeg"]), price: "5,8", unit: "each"},
   {name: ["Mărturii", "Köszönőajándékok", "Wedding favours"], images: imagePaths("decor/koszonoajandek", ["WhatsApp Image 2026-12-28 at 19.42.34.jpeg"]), note: ["7,5 lei cu toate detaliile; 6 lei fără funde; 4 lei fără stickere", "7,5 lej mindennel; 6 lej masnik nélkül; 4 lej matricák nélkül", "7,5 lei with everything; 6 lei without bows; 4 lei without stickers"], price: null, customPrice: "7,5 / 6 / 4", description: [
-    "Pachetul standard conține o sticluță și o pungă. Vă oferim și plicuri pentru mese, în care invitații pot pune darul de nuntă.",
-    "A standard csomag egy üveget és egy szatyrot tartalmaz. Ajándékba pénzátadó borítékokat is adunk az asztalokra, amelyekbe a meghívottak betehetik a nászajándékot.",
-    "The standard package includes a bottle and a bag. We also include complimentary envelopes for the tables, so guests can leave their monetary gifts."
+    "Pachetul standard conține o sticluță și o pungă. Vă ofer și plicuri pentru mese, în care invitații pot pune darul de nuntă.",
+    "A standard csomag egy üveget és egy szatyrot tartalmaz. Ajándékba pénzátadó borítékokat is adok az asztalokra, amelyekbe a meghívottak betehetik a nászajándékot.",
+    "The standard package includes a bottle and a bag. I also include complimentary envelopes for the tables, so guests can leave their monetary gifts."
   ]},
   {name: ["Panou de bun venit personalizat", "Személyre szabott üdvözlőtábla", "Personalised welcome sign"], images: imagePaths("decor/udvozlotabla", ["WhatsApp Image 2026-12-28 at 19.39.54.jpeg"]), price: null},
   {name: ["Tote bag pentru domnișoarele de onoare", "Vászontáska koszorúslányoknak", "Bridesmaid tote bag"], images: imagePaths("decor/vaszontaska", ["WhatsApp Image 2026-12-28 at 19.40.40.jpeg", "WhatsApp Image 2026-12-28 at 19.42.22.jpeg"]), price: "50"},
@@ -254,6 +242,7 @@ const decor = [
 ];
 
 const languageIndex = {ro: 0, hu: 1, en: 2};
+const freebiePreviews = {ro: "13_RO_habbit_01.jpg", hu: "11_HU_habbit_01.jpg", en: "6_EN_habbit_01.jpg"};
 const selections = products.map(() => new Set());
 const quoteDetails = products.map(() => ({quantity: "30", delivery: false, name: "", date: ""}));
 const includedExtras = {
@@ -279,7 +268,7 @@ function media(item, className, label, showLabel = true, alt = "") {
   if (image) {
     return `<div class="media-placeholder ${className}"><img src="${image}" alt="${alt}" loading="lazy"></div>`;
   }
-  return `<div class="media-placeholder ${className}"${showLabel ? "" : ' aria-hidden="true"'}><span class="placeholder-content"><span class="placeholder-icon" aria-hidden="true">✳</span>${showLabel ? `<span>${label}</span>` : ""}</span></div>`;
+  return `<div class="media-placeholder ${className}"${showLabel ? "" : ' aria-hidden="true"'}>${showLabel ? `<span class="placeholder-content">${label}</span>` : ""}</div>`;
 }
 
 function renderList(items, language, translations) {
@@ -292,7 +281,7 @@ function renderList(items, language, translations) {
     const isDecor = items === decor;
     const image = media(item, isDecor ? "decor-image" : "extra-thumb", translations.photoSoon, isDecor, isDecor ? item.name[index] : "");
     return isDecor
-      ? `<div class="decor-card"><button class="decor-card-button" type="button" data-decor="${itemIndex}"${item.id ? ` id="${item.id}"` : ""} aria-label="${translations.viewDecorProduct}: ${item.name[index]}">${image}${row}<span class="view-product">${translations.viewDecorProduct} ↗</span></button></div>`
+      ? `<div class="decor-card"><button class="decor-card-button" type="button" data-decor="${itemIndex}"${item.id ? ` id="${item.id}"` : ""} aria-label="${translations.viewDecorProduct}: ${item.name[index]}">${image}${row}<span class="view-product">${translations.viewDecorProduct}</span></button></div>`
       : `<div class="extra-card">${image}${row}</div>`;
   }).join("");
 }
@@ -304,6 +293,8 @@ function setLanguage(language) {
   const translations = copy[language];
   const index = languageIndex[language];
   document.documentElement.lang = language;
+  const freebiePreview = document.getElementById("freebie-preview");
+  if (freebiePreview) freebiePreview.src = `freebies/previews/${freebiePreviews[language]}`;
   const customMessage = document.getElementById("custom-message");
   if (customMessage && customMessage.validity.customError) {
     customMessage.setCustomValidity(translations.customMessageRequired);
@@ -328,7 +319,7 @@ function setLanguage(language) {
       ${media(product, `product-art tone-${i % 5}`, translations.photoSoon, true, product.name[index])}
       <div class="product-top"><h3>${product.name[index]}</h3><span class="product-price">${price}${product.price ? ` <small>${translations.each}</small>` : ""}</span></div>
       <div class="product-meta">${size}<span>${product.noOnline ? translations.noOnline : translations.online}</span></div>
-      <span class="view-product">${translations.viewProduct} ↗</span>
+      <span class="view-product">${translations.viewProduct}</span>
     </button></article>`;
   }).join("");
   if (decorList) decorList.innerHTML = renderList(decor, language, translations);
@@ -342,9 +333,9 @@ function productGallery(product, translations, index) {
   return `<div class="dialog-image product-gallery" role="group" aria-label="${product.name[index]} — ${translations.gallery}">
     <div class="gallery-stage"><img src="${images[currentPhoto]}" alt="${product.name[index]} — ${translations.photoLabel} ${currentPhoto + 1}"></div>
     ${images.length > 1 ? `<div class="gallery-controls">
-      <button type="button" data-gallery-step="-1" aria-label="${translations.previousPhoto}">‹</button>
+      <button type="button" data-gallery-step="-1">${translations.previousPhoto}</button>
       <span class="gallery-count" aria-live="polite">${currentPhoto + 1} / ${images.length}</span>
-      <button type="button" data-gallery-step="1" aria-label="${translations.nextPhoto}">›</button>
+      <button type="button" data-gallery-step="1">${translations.nextPhoto}</button>
     </div>` : ""}
   </div>`;
 }
@@ -372,7 +363,7 @@ function renderDecorDialog() {
       <div class="dialog-price">${price}${unit}</div>
       ${item.note ? `<p class="dialog-description">${item.note[index]}</p>` : ""}
       ${item.description ? `<p class="dialog-description">${item.description[index]}</p>` : ""}
-      <a class="button button-dark whatsapp-link decor-whatsapp" href="https://wa.me/40770126599?text=${encodeURIComponent(message)}" target="_blank" rel="noopener noreferrer">${translations.decorWhatsApp} <span aria-hidden="true">↗</span></a>
+      <a class="button button-dark whatsapp-link decor-whatsapp" href="https://wa.me/40770126599?text=${encodeURIComponent(message)}" target="_blank" rel="noopener noreferrer">${translations.decorWhatsApp}</a>
       <p class="selection-note">${translations.whatsappNote}</p>
     </div>
   </div>`;
@@ -416,7 +407,7 @@ function renderDialog() {
       <div class="quote-summary" id="quote-summary" aria-live="polite"></div>
       <div class="quote-field"><label for="customer-name">${translations.customerName}</label><input id="customer-name" data-quote="name" type="text" autocomplete="name"></div>
       <div class="quote-field"><label for="desired-date">${translations.desiredDate}</label><input id="desired-date" data-quote="date" type="date"></div>
-      <a class="button button-dark whatsapp-link" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">${translations.sendWhatsApp} <span aria-hidden="true">↗</span></a>
+      <a class="button button-dark whatsapp-link" id="whatsapp-link" href="#" target="_blank" rel="noopener noreferrer">${translations.sendWhatsApp}</a>
       <p class="selection-note">${translations.whatsappNote} ${translations.selectionNote}</p>
     </div>
   </div>`;

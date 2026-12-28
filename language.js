@@ -17,20 +17,20 @@ function updatePageLinks(language) {
 const chromeCopy = {
   ro: {
     invitations: "Invitații", decor: "Decor de eveniment", online: "Invitații online",
-    about: "Despre noi", freebies: "Freebies", terms: "Termeni și confidențialitate",
-    instagram: "Urmăriți-ne pe Instagram", top: "Înapoi sus ↑",
+    about: "Despre mine", freebies: "Freebies", terms: "Termeni și confidențialitate",
+    instagram: "Urmăriți-mă pe Instagram", top: "Înapoi sus",
     navigation: "Navigare principală", footerNavigation: "Linkuri de subsol", languages: "Limba"
   },
   hu: {
     invitations: "Meghívók", decor: "Esküvői dekor", online: "Online meghívó",
-    about: "Rólunk", freebies: "Freebies", terms: "Feltételek és adatvédelem",
-    instagram: "Kövessetek Instagramon", top: "Vissza a tetejére ↑",
+    about: "Rólam", freebies: "Freebies", terms: "Feltételek és adatvédelem",
+    instagram: "Kövessetek Instagramon", top: "Vissza a tetejére",
     navigation: "Fő navigáció", footerNavigation: "Lábléc hivatkozásai", languages: "Nyelv"
   },
   en: {
     invitations: "Invitations", decor: "Wedding décor", online: "Online invitations",
-    about: "About us", freebies: "Freebies", terms: "Terms & privacy",
-    instagram: "Follow us on Instagram", top: "Back to top ↑",
+    about: "About me", freebies: "Freebies", terms: "Terms & privacy",
+    instagram: "Follow me on Instagram", top: "Back to top",
     navigation: "Main navigation", footerNavigation: "Footer links", languages: "Language"
   }
 };
@@ -55,7 +55,7 @@ function renderSiteChrome(language) {
     </div>`;
   document.getElementById("site-footer").innerHTML = `
     <a class="footer-logo" href="https://www.instagram.com/fridaystoriesstudio/" target="_blank" rel="noopener noreferrer"><img src="logo.png" alt="Friday Stories Studio"></a>
-    <a class="footer-instagram" href="https://www.instagram.com/fridaystoriesstudio/" target="_blank" rel="noopener noreferrer">${text.instagram} <span aria-hidden="true">↗</span></a>
+    <a class="footer-instagram" href="https://www.instagram.com/fridaystoriesstudio/" target="_blank" rel="noopener noreferrer">${text.instagram}</a>
     <p class="footer-contact">© 2025 PÉNTEK ALIZ-ERZSÉBET - PFA <span aria-hidden="true">·</span> <a href="mailto:fridaystoriesstudio@gmail.com">fridaystoriesstudio@gmail.com</a> <span aria-hidden="true">·</span> <a href="https://www.instagram.com/fridaystoriesstudio/" target="_blank" rel="noopener noreferrer">@fridaystoriesstudio</a></p>
     <nav class="footer-links" aria-label="${text.footerNavigation}">
       <a href="about.html" data-page-link="about.html">${text.about}</a>

@@ -1,6 +1,6 @@
 const infoCopy = {
   ro: {
-    back: "Înapoi la colecție", photo: "Fotografie în curând",
+    back: "Înapoi la colecție", photo: "Fotografie indisponibilă",
     about: {
       eyebrow: "DESPRE MINE", title: "Bună,<br><em>sunt Aliz!</em>",
       intro: "Sunt Aliz, creatoarea Friday Stories Studio. Lucrez ca programatoare, iar în afara jobului îmi găsesc bucuria în a crea și în a-mi da frâu liber imaginației.",
@@ -36,8 +36,10 @@ const infoCopy = {
     },
     bridesmaids: {
       eyebrow: "BRIDESMAIDS SPECIAL", title: "Pentru domnișoarele<br><em>de onoare.</em>",
-      intro: "Pregătim ceva special pentru domnișoarele de onoare. Reveniți în curând!",
-      sections: [["În curând", "Mai multe detalii vor apărea aici în curând."]]
+      intro: "Un cadou pentru domnișoarele de onoare.",
+      photo: "Tote bag pentru domnișoarele de onoare",
+      cta: "Întrebați despre tote bag pe WhatsApp",
+      sections: [["Tote bag pentru domnișoarele de onoare", "Scrieți-mi pe WhatsApp pentru detalii despre tote bag."]]
     },
     terms: {
       eyebrow: "INFORMAȚII IMPORTANTE", title: "Termeni și<br><em>confidențialitate.</em>",
@@ -46,13 +48,13 @@ const infoCopy = {
         ["Prețuri și solicitări", "Calculatorul oferă o estimare, nu o comandă finală. Numărul minim este de 30 de invitații. Livrarea Sameday este opțională și costă 20 lei pe comandă. Prețul final, detaliile și termenul de realizare se stabilesc prin conversație. Facturile pentru comenzi sunt emise de PÉNTEK ALIZ-ERZSÉBET - PFA."],
         ["Consultanță pentru modele personalizate", "Dacă nu aveți un model pregătit și doriți propuneri personalizate, vă voi prezenta modele pe baza propriei mele viziuni. Această consultanță costă 50 lei, sumă care se scade din prețul final dacă plasați comanda la mine. Dacă alegeți să mergeți la alt furnizor cu modelul pregătit de mine, suma nu se rambursează."],
         ["Datele din solicitare", "Datele introduse în calculator sau în formularul pentru o invitație personalizată rămân în pagina deschisă și nu sunt salvate într-o bază de date a acestui site. Dacă alegeți WhatsApp și trimiteți mesajul, numele și detaliile solicitării pot fi folosite pentru a discuta cererea. Numărul asociat contului vostru nu este salvat de acest site; el poate rămâne în conversația WhatsApp pentru a vă putea contacta."],
-        ["WhatsApp și alți furnizori", "Mesajele trimise prin WhatsApp pot rămâne în conversație și sunt gestionate și de WhatsApp, conform propriilor politici; nu promitem ștergerea lor automată. Furnizorul de găzduire poate prelucra date tehnice precum adresa IP. Site-ul încarcă fonturi de la Google, care poate primi date tehnice ale conexiunii."],
+        ["WhatsApp și alți furnizori", "Mesajele trimise prin WhatsApp pot rămâne în conversație și sunt gestionate și de WhatsApp, conform propriilor politici; nu promit ștergerea lor automată. Furnizorul de găzduire poate prelucra date tehnice precum adresa IP. Site-ul încarcă fonturi de la Google, care poate primi date tehnice ale conexiunii."],
         ["Întrebări despre date", "Pentru întrebări despre solicitarea voastră sau despre datele personale, mă puteți contacta prin WhatsApp sau la fridaystoriesstudio@gmail.com."]
       ]
     }
   },
   hu: {
-    back: "Vissza a meghívókhoz", photo: "Fotó hamarosan",
+    back: "Vissza a meghívókhoz", photo: "Fotó nem elérhető",
     about: {
       eyebrow: "RÓLAM", title: "Sziasztok,<br><em>Aliz vagyok!</em>",
       intro: "Aliz vagyok, a Friday Stories Studio megálmodója. Programozóként dolgozom, a munkám mellett pedig az alkotásban találom meg azt a teret, ahol szabadon megélhetem a kreativitásomat.",
@@ -69,7 +71,7 @@ const infoCopy = {
       intro: "A papírmeghívó kézzelfogható emlék, az online meghívóval pedig a nagy nap részletei mindig kéznél vannak.",
       photo: "Online meghívó telefonon, papírmeghívók mellett",
       sections: [
-        ["Mi van az árban?", "A saját mintával nyomtatott Basic modellek kivételével minden meghívónk ára tartalmazza a tervezést és az online meghívót. A vendégek telefonhívással jelezhetnek vissza."],
+        ["Mi van az árban?", "A saját mintával nyomtatott Basic modellek kivételével minden meghívóm ára tartalmazza a tervezést és az online meghívót. A vendégek telefonhívással jelezhetnek vissza."],
         ["Egyszerű megosztás", "Az online meghívót könnyen továbbíthatjátok szeretteiteknek, akik telefonon is egyszerűen megtalálják az esemény részleteit."],
         ["Űrlapos visszajelzést szeretnétek?", "Rendelésenként 199 lejért online visszajelzési űrlapot és a válaszokat összesítő statisztikát is választhattok."]
       ]
@@ -88,8 +90,10 @@ const infoCopy = {
     },
     bridesmaids: {
       eyebrow: "BRIDESMAIDS SPECIAL", title: "A koszorúslányoknak,<br><em>szeretettel.</em>",
-      intro: "Valami különlegessel készülünk a koszorúslányoknak. Nézzetek vissza hamarosan!",
-      sections: [["Hamarosan", "A részletek hamarosan megérkeznek."]]
+      intro: "Ajándék a koszorúslányoknak.",
+      photo: "Vászontáska koszorúslányoknak",
+      cta: "Érdeklődjetek a vászontáskáról WhatsAppon",
+      sections: [["Vászontáska koszorúslányoknak", "A vászontáska részleteivel kapcsolatban írjatok nekem WhatsAppon."]]
     },
     terms: {
       eyebrow: "FONTOS TUDNIVALÓK", title: "Feltételek és<br><em>adatvédelem.</em>",
@@ -98,13 +102,13 @@ const infoCopy = {
         ["Árak és ajánlatkérés", "A kalkulátor becslést ad, nem végleges megrendelést. A minimális mennyiség 30 meghívó. A Sameday szállítás választható, díja 20 lej rendelésenként. A végleges árat, a részleteket és az elkészülés idejét beszélgetésben egyeztetjük. A megrendelésekről a PÉNTEK ALIZ-ERZSÉBET - PFA állít ki számlát."],
         ["Egyedi minták egyeztetése", "Ha nincs kész mintátok, és egyedi ötleteket kértek, a saját elképzelésem alapján mutatok nektek mintákat. Az ilyen egyeztetés díja 50 lej, amelyet levonok a végösszegből, ha nálam rendeltek. Ha az általam készített mintával más szolgáltatóhoz fordultok, a díjat nem térítem vissza."],
         ["Az ajánlatkérés adatai", "A kalkulátorba vagy az egyedi meghívó űrlapjába írt adatok a megnyitott oldalon maradnak; ez a weboldal nem menti őket adatbázisba. Ha a WhatsAppot választjátok és elkülditek az üzenetet, a megadott név és az igény részletei az egyeztetéshez használhatók. A fiókotokhoz tartozó telefonszámot a weboldal nem menti el; az a WhatsApp-beszélgetésben maradhat meg, hogy kapcsolatba léphessek veletek."],
-        ["WhatsApp és más szolgáltatók", "Az elküldött üzenetek megmaradhatnak a WhatsApp-beszélgetésben, és azokat a WhatsApp is kezeli a saját szabályzata szerint; automatikus törlést nem ígérünk. A tárhelyszolgáltató technikai adatokat, például IP-címet kezelhet. Az oldal Google-betűtípusokat tölt be, így a Google is kaphat technikai kapcsolati adatokat."],
+        ["WhatsApp és más szolgáltatók", "Az elküldött üzenetek megmaradhatnak a WhatsApp-beszélgetésben, és azokat a WhatsApp is kezeli a saját szabályzata szerint; automatikus törlést nem ígérek. A tárhelyszolgáltató technikai adatokat, például IP-címet kezelhet. Az oldal Google-betűtípusokat tölt be, így a Google is kaphat technikai kapcsolati adatokat."],
         ["Kérdések az adatkezelésről", "Az ajánlatkéréssel vagy a személyes adataitok kezelésével kapcsolatos kérdéseitekkel WhatsAppon vagy a fridaystoriesstudio@gmail.com címen keressetek."]
       ]
     }
   },
   en: {
-    back: "Back to invitations", photo: "Photograph coming soon",
+    back: "Back to invitations", photo: "Photo unavailable",
     about: {
       eyebrow: "ABOUT ME", title: "Hi,<br><em>I'm Aliz!</em>",
       intro: "I'm Aliz, the creator of Friday Stories Studio. I work as a programmer, and outside my day job I find joy in making things and letting my creativity come to life.",
@@ -140,8 +144,10 @@ const infoCopy = {
     },
     bridesmaids: {
       eyebrow: "BRIDESMAIDS SPECIAL", title: "For your<br><em>bridesmaids.</em>",
-      intro: "Something special for your bridesmaids is on its way. Come back soon!",
-      sections: [["Coming soon", "More details will appear here soon."]]
+      intro: "A gift for your bridesmaids.",
+      photo: "Bridesmaid tote bag",
+      cta: "Ask about the tote bag on WhatsApp",
+      sections: [["Bridesmaid tote bag", "Message me on WhatsApp for details about the tote bag."]]
     },
     terms: {
       eyebrow: "IMPORTANT INFORMATION", title: "Terms and<br><em>privacy.</em>",
@@ -177,10 +183,10 @@ function renderInfo(language) {
         ${content.items.map(([title, description, file]) => `<article class="freebie-card">
           <div class="freebie-art"><img src="freebies/previews/${file.replace(/\.pdf$/, ".jpg")}" alt="" loading="lazy"></div>
           <h2>${title}</h2><p>${description}</p>
-          <a class="text-link" href="freebies/${file}" download aria-label="${content.download} — ${title}">${content.download} <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="freebies/${file}" download aria-label="${content.download} — ${title}">${content.download}</a>
         </article>`).join("")}
       </section>
-      <a class="button button-dark info-back" href="invitations.html" data-page-link="invitations.html">${text.back} <span aria-hidden="true">↗</span></a>
+      <a class="button button-dark info-back" href="invitations.html" data-page-link="invitations.html">${text.back}</a>
     </main>
     <footer id="site-footer"></footer>`;
     renderSiteChrome(language);
@@ -191,13 +197,13 @@ function renderInfo(language) {
   <main class="info-main">
     <section class="info-hero">
       <div><p class="eyebrow">${content.eyebrow}</p><h1>${content.title}</h1><p class="info-intro">${content.intro}</p></div>
-      ${page === "terms" ? "" : page === "about" ? `<img class="info-image about-portrait" src="aliz.jpeg" width="1200" height="1600" alt="${content.photo}">` : page === "online" ? `<img class="info-image online-photo" src="images/online.jpeg" width="1200" height="1600" alt="${content.photo}">` : `<div class="media-placeholder info-image"><div class="placeholder-content"><span class="placeholder-icon" aria-hidden="true">✳</span><span>${text.photo}</span></div></div>`}
+      ${page === "terms" ? "" : page === "about" ? `<img class="info-image about-portrait" src="aliz.jpeg" width="1200" height="1600" alt="${content.photo}">` : page === "online" ? `<img class="info-image online-photo" src="images/online.jpeg" width="1200" height="1600" alt="${content.photo}">` : page === "bridesmaids" ? `<img class="info-image online-photo" src="images/decor/vaszontaska/WhatsApp Image 2026-12-28 at 19.42.22.jpeg" alt="${content.photo}">` : `<div class="media-placeholder info-image"><div class="placeholder-content"><span>${text.photo}</span></div></div>`}
     </section>
     <section class="info-content">
       ${content.sections.map(section => `<article class="info-section"><h2>${section[0]}</h2><p>${section[1]}</p></article>`).join("")}
-      ${page === "terms" ? '<a class="info-contact" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer">WhatsApp ↗</a>' : ""}
-      ${page === "about" ? `<a class="info-contact" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer">${content.cta} ↗</a>` : ""}
-      <a class="button button-dark info-back" href="invitations.html" data-page-link="invitations.html">${text.back} <span aria-hidden="true">↗</span></a>
+      ${page === "terms" ? '<a class="info-contact" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer">WhatsApp</a>' : ""}
+      ${page === "about" || page === "bridesmaids" ? `<a class="info-contact" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer">${content.cta}</a>` : ""}
+      <a class="button button-dark info-back" href="invitations.html" data-page-link="invitations.html">${text.back}</a>
     </section>
   </main>
   <footer id="site-footer"></footer>`;
