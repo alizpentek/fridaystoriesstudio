@@ -8,8 +8,25 @@ const copy = {
     categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Păstrați momentele vesele alături de invitați.", viewPhotobooth: "Descoperă photobooth-ul",
     viewInvitations: "Descoperă invitațiile", viewDecor: "Descoperă decorul", viewOnline: "Descoperă invitația online",
     categoryFreebies: "Freebies", categoryFreebiesText: "Resurse gratuite de descărcat și imprimat.", viewFreebies: "Descoperă freebies",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Un cadou pentru domnișoarele de onoare.", viewBridesmaids: "Descoperă Bridesmaids Special",
+    categoryBridesmaids: "Cadouri pentru domnișoarele de onoare", categoryBridesmaidsText: "Un cadou pentru domnișoarele de onoare.", viewBridesmaids: "Descoperă cadourile",
+    categoryQr: "Fotografii prin cod QR", categoryQrText: "Adunați fotografiile invitaților într-un singur loc.", viewQr: "Descoperă aplicația",
+    categorySeasonal: "Cadouri sezoniere", categorySeasonalText: "Cadouri speciale pentru cei dragi.",
+    welcomeTitle: "Bine ați venit!", welcomeText: "Descoperiți și cadourile mele sezoniere, iar pentru noutăți și inspirație, urmăriți-mă pe Instagram.", welcomeSeasonal: "Cadouri sezoniere",
+    weddingEditCardText: "Un pachet digital pentru detaliile nunții voastre.", weddingEditDiscover: "Descoperă pachetul", weddingEditEyebrow: "UN PACHET PENTRU NUNTA VOASTRĂ",
+    weddingEditIntro: "Detaliile digitale ale nunții voastre, aduse împreună într-un stil personal și armonios.", weddingEditDescription: "Fie că distanța vă ține departe sau preferați să vă pregătiți online, am creat acest pachet ca să vă ajut cu detaliile de design ale zilei voastre.",
+    weddingEditPrice: "489 lei", weddingEditOrder: "Să povestim pe WhatsApp", weddingEditMessage: "Bună! Aș dori să aflu mai multe despre pachetul The Wedding Edit.",
+    weddingEditDetailsEyebrow: "PENTRU ZIUA VOASTRĂ", weddingEditIncludesTitle: "Tot ce este<br><em>inclus.</em>", weddingEditClosing: "Îmi povestiți ideile voastre, iar eu vă îndrum și le transform în detalii de design care se potrivesc poveștii voastre.",
+    weddingEditItem1: "Un video Save the Date personalizat, creat din fotografia voastră", weddingEditItem2: "Un website de invitație la nuntă personalizat", weddingEditItem3: "O invitație PDF creată pentru voi", weddingEditItem4: "Un șablon pentru planul de așezare", weddingEditItem5: "Șabloane asortate pentru meniu și papetăria de masă", weddingEditItem6: "Două modele de stickere de imprimat pentru mărturii", weddingEditItem7: "O consultație individuală despre culori și calitatea hârtiei",
+    qrEyebrow: "AMINTIRILE VĂZUTE PRIN OCHII INVITAȚILOR", qrTitle: "Fiecare clipă,<br><em>împreună.</em>", qrIntro: "De la dansurile spontane la micile momente pe care poate nu le-ați văzut: adunați fotografiile invitaților într-un singur loc.",
+    qrHow: "Invitații scanează codul QR și își pot încărca fotografiile în aplicație pe parcursul nunții. Apoi vă puteți bucura de amintirile adunate în galerie.", qrCardAlt: "Un exemplu de cartonaș cu cod QR pentru fotografiile de nuntă",
+    qrStepsTitle: "Amintirile voastre,<br><em>din mai multe perspective.</em>", qrUploadTitle: "Invitații încarcă fotografiile", qrUploadText: "După scanarea codului QR, se deschide pagina de încărcare, unde invitații pot împărtăși momentele surprinse de ei.", qrUploadAlt: "Exemplu al paginii de încărcare a fotografiilor",
+    qrGalleryTitle: "Voi descoperiți galeria", qrGalleryText: "Fotografiile adunate vă oferă ocazia să retrăiți ziua și să descoperiți detaliile văzute prin ochii celor dragi.", qrGalleryAlt: "Exemplu al galeriei de fotografii", qrPrice: "300 lei", qrOrder: "Întreabă-mă pe WhatsApp", qrMessage: "Bună! Aș dori să aflu mai multe despre aplicația de fotografii prin cod QR.",
     homeStoryEyebrow: "POVESTEA MEA", homeStoryTitle: "Povestea voastră,<br><em>în fiecare detaliu.</em>", homeStoryText: "Am absolvit și un curs de organizare a nunților, așa că vă pot ajuta ca toate detaliile zilei voastre să se îmbine armonios. Voi visați, eu le pun cap la cap!", homeAboutLink: "Descoperă povestea mea",
+    seasonalDiscover: "Descoperă ediția sezonieră", seasonalEyebrow: "EDIȚIE SEZONIERĂ", seasonalTitle: "Un cadou mic,<br><em>o bucurie mare.</em>", seasonalIntro: "Surprindeți-vă partenerul sau familia cu un calendar special, creat de mine cu grijă pentru voi.",
+    seasonalFloralAlt: "Calendar floral în formă de vază cu flori", seasonalFixAlt: "Calendar Mr. Fix-It cu unelte", seasonalFloralDescription: "Un calendar floral pentru ea.", seasonalFixDescription: "Un calendar cu unelte pentru el.",
+    seasonalPersonalAlt: "Exemplu de calendar personalizat pentru familie", seasonalPersonalTitle: "Calendar foto personalizat", seasonalPersonalDescription: "Un cadou pentru partener sau familie, cu amintirile voastre. Trimiteți-mi 15 fotografii pe WhatsApp, iar eu le voi folosi pentru a crea calendarul.", seasonalOrder: "Comandă pe WhatsApp",
+    seasonalSmallPrice: "A6 · 40 lei", seasonalPhotoPrice: "A4 · 75 lei", seasonalPhotoName: "calendarul foto personalizat A4", seasonalMessage: "Bună! Aș dori să comand:", seasonalFloralOrder: "Comandă Floral Calendar pe WhatsApp", seasonalFixOrder: "Comandă Mr. Fix-It Calendar pe WhatsApp", seasonalPhotoOrder: "Comandă calendarul foto personalizat pe WhatsApp",
+    instagramTitle: "Dincolo de<br><em>detalii.</em>", instagramIntro: "Pentru noutăți, inspirație și o privire mai personală în culisele atelierului, urmăriți-mă pe Instagram.", instagramFollow: "Urmăriți-mă pe Instagram", instagramOpen: "Vezi postarea pe Instagram", instagramPost: "Postare Instagram",
     customQuoteTitle: "Nu ați găsit invitația potrivită?",
     customQuoteIntro: "Povestiți-mi ce vă imaginați și cereți o estimare personalizată pe WhatsApp.",
     customDesignFee: "Dacă nu aveți un model pregătit, vă pot propune modele după propria mea viziune. Consultanța costă 50 lei, sumă scăzută din prețul final dacă plasați comanda la mine. Dacă mergeți la alt furnizor cu modelul pregătit de mine, suma nu se rambursează.",
@@ -28,6 +45,9 @@ const copy = {
     selected: "opțiuni selectate", included: "Inclus în acest model", unavailable: "Indisponibil pentru acest model",
     sealRequired: "Alegeți mai întâi un sigiliu",
     quantity: "Număr de invitații", minimum: "Comanda minimă este de 30 de bucăți.",
+    foreverTitle: "Rama pentru totdeauna", foreverDescription: "Așez invitația voastră într-o ramă decorată, ca să păstrați această amintire la vedere mereu.", foreverAdd: "Adăugați rama la comanda voastră", foreverPromotion: "Comandați până pe 31 ianuarie 2027 inclusiv și beneficiați de 50% reducere.", foreverFrameAlt: "Invitație de nuntă într-o ramă decorată", foreverDetailsAlt: "Detalii de papetărie pentru rama cu invitația",
+    foreverCardText: "Invitația voastră, păstrată într-o ramă decorată.", foreverDiscover: "Descoperă rama", foreverEyebrow: "O AMINTIRE PENTRU TOTDEAUNA", foreverPageLead: "Invitația voastră merită un loc în povestea de după nuntă.", foreverPageIntro: "Așez invitația într-o ramă decorată, ca să vă puteți bucura de ea zi de zi și să vă amintiți de începutul poveștii voastre.",
+    foreverStoryEyebrow: "DINCOLO DE ZIUA NUNȚII", foreverStoryTitle: "Povestea voastră,<br><em>la vedere.</em>", foreverStoryText: "Invitația poartă data, numele și emoția începutului. În loc să rămână într-o cutie, ea devine un mic colț de amintire în casa voastră. Fiecare privire vă poate aduce înapoi la ziua în care ați spus „da”.", foreverStoryClosing: "O pregătesc cu grijă, alături de detalii decorative, pentru ca un simbol al zilei voastre să rămână aproape de voi.", foreverOrder: "Întreabă-mă pe WhatsApp", foreverMessage: "Bună! Aș dori să aflu mai multe despre rama pentru totdeauna.",
     invalidQuantity: "Introduceți un număr întreg de minimum 30 de bucăți.",
     shipping: "Livrare Sameday", shippingOptional: "Opțional · 20 lei / comandă",
     customerName: "Numele vostru (opțional)", desiredDate: "Data dorită pentru finalizare (opțional)",
@@ -57,8 +77,25 @@ const copy = {
     categoryPhotobooth: "Fotófülke", categoryPhotoboothText: "Örökítsétek meg a vidám pillanatokat a vendégekkel.", viewPhotobooth: "Nézzétek meg a fotófülkét",
     viewInvitations: "Nézzétek meg a meghívókat", viewDecor: "Fedezzétek fel a dekort", viewOnline: "Ismerjétek meg az online meghívót",
     categoryFreebies: "Freebies", categoryFreebiesText: "Ingyenesen letölthető és nyomtatható anyagok.", viewFreebies: "Fedezzétek fel az ingyenes anyagokat",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "Ajándék a koszorúslányoknak.", viewBridesmaids: "Nézzétek meg a Bridesmaids Specialt",
+    categoryBridesmaids: "Koszorúslány-meglepetések", categoryBridesmaidsText: "Ajándék a koszorúslányoknak.", viewBridesmaids: "Nézzétek meg az ajándékokat",
+    categoryQr: "QR-kódos képfeltöltés", categoryQrText: "Gyűjtsétek össze a vendégeitek fotóit egy helyen.", viewQr: "Ismerjétek meg az alkalmazást",
+    categorySeasonal: "Szezonális ajándékok", categorySeasonalText: "Különleges ajándékok a szeretteiteknek.",
+    welcomeTitle: "Üdvözöllek!", welcomeText: "Nézzétek meg a szezonális ajándékaimat is, újdonságokért és inspirációért pedig kövessetek Instagramon!", welcomeSeasonal: "Szezonális ajándékok",
+    weddingEditCardText: "Digitális csomag az esküvőtök összehangolt részleteihez.", weddingEditDiscover: "Fedezzétek fel a csomagot", weddingEditEyebrow: "EGY CSOMAG AZ ESKÜVŐTÖKHÖZ",
+    weddingEditIntro: "Az esküvőtök digitális részletei, személyes és összehangolt stílusban.", weddingEditDescription: "Akár a távolság miatt kerestek online megoldást, akár egyszerűen így kényelmesebb, ezt a csomagot azért hoztam létre, hogy segítsek a nagy nap tervezési részleteiben.",
+    weddingEditPrice: "489 lej", weddingEditOrder: "Beszélgessünk WhatsAppon", weddingEditMessage: "Szia! Szeretnék többet megtudni a The Wedding Edit csomagról.",
+    weddingEditDetailsEyebrow: "A TI NAPOTOKRA", weddingEditIncludesTitle: "Amit a csomag<br><em>tartalmaz.</em>", weddingEditClosing: "Meséljétek el az elképzeléseiteket: segítek eligazodni, és a történetetekhez illő, összehangolt részletekké formálom az ötleteiteket.",
+    weddingEditItem1: "Személyre szabott Save the Date videó a fotótokból", weddingEditItem2: "Egyedi esküvői meghívó weboldal", weddingEditItem3: "Nektek tervezett PDF-meghívó", weddingEditItem4: "Ültetési rend sablon", weddingEditItem5: "Egymáshoz illő menü- és asztali papírkellék-sablonok", weddingEditItem6: "Két nyomtatható matricaminta a köszönőajándékokhoz", weddingEditItem7: "Személyes, egyéni konzultáció a színekről és a papír minőségéről",
+    qrEyebrow: "EMLÉKEK A VENDÉGEITEK SZEMÉVEL", qrTitle: "Minden pillanat,<br><em>együtt.</em>", qrIntro: "A felszabadult táncoktól azokig az apró pillanatokig, amelyeket talán észre sem vettetek: gyűjtsétek össze a vendégeitek fotóit egy helyen.",
+    qrHow: "A vendégek beolvassák a QR-kódot, és az esküvő folyamán feltölthetik a képeiket az alkalmazásba. A galériában aztán együtt fedezhetitek fel az összegyűlt emlékeket.", qrCardAlt: "Példa QR-kódos kártyára esküvői képekhez",
+    qrStepsTitle: "A ti napotok,<br><em>sokféle szemszögből.</em>", qrUploadTitle: "A vendégek feltöltik a képeiket", qrUploadText: "A QR-kód beolvasása után megnyílik a feltöltési oldal, ahol a vendégek megoszthatják az általuk megörökített pillanatokat.", qrUploadAlt: "Példa a képfeltöltő oldalra",
+    qrGalleryTitle: "Ti felfedezitek a galériát", qrGalleryText: "Az összegyűlt fotókkal újra átélhetitek a napot, és megláthatjátok a részleteket, ahogyan a szeretteitek látták őket.", qrGalleryAlt: "Példa a képgalériára", qrPrice: "300 lej", qrOrder: "Érdeklődjetek WhatsAppon", qrMessage: "Szia! Szeretnék többet megtudni a QR-kódos képfeltöltő alkalmazásról.",
     homeStoryEyebrow: "A TÖRTÉNETEM", homeStoryTitle: "A történetetek,<br><em>minden részletben.</em>", homeStoryText: "Elvégeztem egy esküvőszervezői tanfolyamot, így abban is segítek, hogy a nagy nap minden részlete összhangban legyen. Ti megálmodjátok, én összefogom!", homeAboutLink: "Ismerjetek meg engem",
+    seasonalDiscover: "Fedezzétek fel a szezonális ajánlatot", seasonalEyebrow: "SZEZONÁLIS KÜLÖNLEGESSÉGEK", seasonalTitle: "Apró ajándék,<br><em>nagy öröm.</em>", seasonalIntro: "Lepjétek meg a párotokat vagy a családotokat egy különleges naptárral, amelyet gondosan készítek nektek.",
+    seasonalFloralAlt: "Virágcsokros váza alakú virágos naptár", seasonalFixAlt: "Mr. Fix-It szerszámos naptár", seasonalFloralDescription: "Virágos naptár nőknek.", seasonalFixDescription: "Szerszámos naptár férfiaknak.",
+    seasonalPersonalAlt: "Példa személyre szabott családi naptárra", seasonalPersonalTitle: "Személyre szabott fotónaptár", seasonalPersonalDescription: "Ajándék a párotoknak vagy a családotoknak, közös emlékeitekkel. Küldjetek nekem 15 fotót WhatsAppon, és ezekből elkészítem a naptárat.", seasonalOrder: "Rendelés WhatsAppon",
+    seasonalSmallPrice: "A6 · 40 lej", seasonalPhotoPrice: "A4 · 75 lej", seasonalPhotoName: "személyre szabott A4-es fotónaptár", seasonalMessage: "Szia! Ezt szeretném megrendelni:", seasonalFloralOrder: "Floral Calendar rendelése WhatsAppon", seasonalFixOrder: "Mr. Fix-It Calendar rendelése WhatsAppon", seasonalPhotoOrder: "Személyre szabott fotónaptár rendelése WhatsAppon",
+    instagramTitle: "A részletek<br><em>mögött.</em>", instagramIntro: "Újdonságokért, inspirációért és személyesebb pillanatokért kövessetek Instagramon, és lessetek be a kulisszák mögé!", instagramFollow: "Kövessetek Instagramon", instagramOpen: "Bejegyzés megtekintése Instagramon", instagramPost: "Instagram-bejegyzés",
     customQuoteTitle: "Nem találtátok meg az igazit?",
     customQuoteIntro: "Meséljétek el, milyen meghívót képzeltetek el, és kérjetek egyedi árbecslést WhatsAppon.",
     customDesignFee: "Ha nincs kész mintátok, a saját elképzelésem alapján mutatok nektek mintákat. Az egyeztetés díja 50 lej, amelyet levonok a végösszegből, ha nálam rendeltek. Ha az általam készített mintával más szolgáltatóhoz fordultok, a díjat nem térítem vissza.",
@@ -77,6 +114,9 @@ const copy = {
     selected: "kiválasztott opció", included: "A modell tartalmazza", unavailable: "Ehhez a modellhez nem elérhető",
     sealRequired: "Előbb válasszatok pecsétet",
     quantity: "Meghívók száma", minimum: "A minimális rendelés 30 darab.",
+    foreverTitle: "Örök keret", foreverDescription: "A meghívótokat díszes keretbe helyezem, hogy mindig szem előtt lehessen ez a különleges emlék.", foreverAdd: "Adjátok hozzá az örök keretet a csomagotokhoz", foreverPromotion: "2027. január 31-ig megrendelve fél áron a tiétek.", foreverFrameAlt: "Esküvői meghívó díszes keretben", foreverDetailsAlt: "Papírrészletek a bekeretezett meghívóhoz",
+    foreverCardText: "A meghívótok díszes keretben, örök emlékként.", foreverDiscover: "Ismerjétek meg az örök keretet", foreverEyebrow: "EGY EMLÉK ÖRÖKRE", foreverPageLead: "A meghívótoknak az esküvő után is helye van a történetetekben.", foreverPageIntro: "Díszes keretbe helyezem a meghívótokat, hogy nap mint nap gyönyörködhessetek benne, és felidézhessétek a közös történetetek kezdetét.",
+    foreverStoryEyebrow: "A NAGY NAPON TÚL", foreverStoryTitle: "A történetetek,<br><em>szem előtt.</em>", foreverStoryText: "A meghívó őrzi a dátumot, a neveiteket és a kezdet izgalmát. Ahelyett, hogy egy doboz mélyén pihenne, az otthonotok személyes emlékévé válhat. Egy-egy pillantás visszarepíthet arra a napra, amikor kimondtátok az igent.", foreverStoryClosing: "Gondosan, dekoratív részletekkel készítem el, hogy a nagy nap egyik jelképe mindig közel lehessen hozzátok.", foreverOrder: "Érdeklődjetek WhatsAppon", foreverMessage: "Szia! Szeretnék többet megtudni az örök keretről.",
     invalidQuantity: "Legalább 30 darabot adjatok meg, egész számként.",
     shipping: "Sameday szállítás", shippingOptional: "Opcionális · 20 lej / rendelés",
     customerName: "Neveitek (nem kötelező)", desiredDate: "Kívánt elkészülési dátum (nem kötelező)",
@@ -106,8 +146,25 @@ const copy = {
     categoryPhotobooth: "Photobooth", categoryPhotoboothText: "Capture joyful moments with your guests.", viewPhotobooth: "Discover the photobooth",
     viewInvitations: "Explore invitations", viewDecor: "Explore décor", viewOnline: "Discover online invitations",
     categoryFreebies: "Freebies", categoryFreebiesText: "Free resources to download and print.", viewFreebies: "Explore freebies",
-    categoryBridesmaids: "Bridesmaids Special", categoryBridesmaidsText: "A gift for your bridesmaids.", viewBridesmaids: "Discover Bridesmaids Special",
+    categoryBridesmaids: "Bridesmaid gifts", categoryBridesmaidsText: "A gift for your bridesmaids.", viewBridesmaids: "Discover bridesmaid gifts",
+    categoryQr: "QR photo sharing", categoryQrText: "Bring your guests' photos together in one place.", viewQr: "Discover the app",
+    categorySeasonal: "Seasonal gifts", categorySeasonalText: "Special gifts for the people you love.",
+    welcomeTitle: "Welcome!", welcomeText: "Explore my seasonal gifts, and follow me on Instagram for updates and inspiration.", welcomeSeasonal: "Seasonal gifts",
+    weddingEditCardText: "A digital package for your wedding details, beautifully brought together.", weddingEditDiscover: "Discover the package", weddingEditEyebrow: "A PACKAGE FOR YOUR WEDDING",
+    weddingEditIntro: "Your wedding's digital details, brought together in a personal, cohesive style.", weddingEditDescription: "Whether distance makes an in-person order difficult or you simply prefer planning online, I created this package to help with the design details of your day.",
+    weddingEditPrice: "489 lei", weddingEditOrder: "Let's chat on WhatsApp", weddingEditMessage: "Hello! I'd like to know more about The Wedding Edit package.",
+    weddingEditDetailsEyebrow: "FOR YOUR DAY", weddingEditIncludesTitle: "What's<br><em>included.</em>", weddingEditClosing: "Share your ideas with me, and I'll guide you and bring them together in a cohesive style that feels like your story.",
+    weddingEditItem1: "A personalised Save the Date video created from your photo", weddingEditItem2: "A custom wedding invitation website", weddingEditItem3: "A PDF invitation designed for you", weddingEditItem4: "A seating plan template", weddingEditItem5: "Matching menu and table stationery templates", weddingEditItem6: "Two printable sticker designs for your wedding favours", weddingEditItem7: "A personal one-to-one consultation on colours and paper quality",
+    qrEyebrow: "MEMORIES THROUGH YOUR GUESTS' EYES", qrTitle: "Every moment,<br><em>together.</em>", qrIntro: "From spontaneous dances to the little moments you might have missed: bring your guests' photos together in one place.",
+    qrHow: "Guests scan the QR code and can upload their photos to the app throughout your wedding. Afterwards, you can enjoy the memories collected in the gallery.", qrCardAlt: "Example of a QR code card for wedding photos",
+    qrStepsTitle: "Your day,<br><em>from every perspective.</em>", qrUploadTitle: "Guests upload their photos", qrUploadText: "After scanning the QR code, guests can open the upload page and share the moments they captured.", qrUploadAlt: "Example of the photo upload page",
+    qrGalleryTitle: "Discover your gallery", qrGalleryText: "The collected photos let you relive the day and see the details through your loved ones' eyes.", qrGalleryAlt: "Example of the photo gallery", qrPrice: "300 lei", qrOrder: "Ask me on WhatsApp", qrMessage: "Hello! I'd like to know more about the QR photo sharing app.",
     homeStoryEyebrow: "MY STORY", homeStoryTitle: "Your story,<br><em>in every detail.</em>", homeStoryText: "I've also completed a wedding planning course, so I can help bring every detail of your big day together. You dream it, I'll bring it all together!", homeAboutLink: "Get to know me",
+    seasonalDiscover: "Discover the seasonal collection", seasonalEyebrow: "SEASONAL SPECIALS", seasonalTitle: "A little gift,<br><em>a lot of joy.</em>", seasonalIntro: "Surprise your partner or family with a special calendar, made with care by me for you.",
+    seasonalFloralAlt: "Floral calendar shaped like a vase of flowers", seasonalFixAlt: "Mr. Fix-It calendar with tools", seasonalFloralDescription: "A floral calendar for her.", seasonalFixDescription: "A tool-themed calendar for him.",
+    seasonalPersonalAlt: "Example of a personalised family calendar", seasonalPersonalTitle: "Personalised photo calendar", seasonalPersonalDescription: "A gift for your partner or family, filled with your memories. Send me 15 photos on WhatsApp and I'll use them to create your calendar.", seasonalOrder: "Order on WhatsApp",
+    seasonalSmallPrice: "A6 · 40 lei", seasonalPhotoPrice: "A4 · 75 lei", seasonalPhotoName: "personalised A4 photo calendar", seasonalMessage: "Hello! I would like to order:", seasonalFloralOrder: "Order Floral Calendar on WhatsApp", seasonalFixOrder: "Order Mr. Fix-It Calendar on WhatsApp", seasonalPhotoOrder: "Order personalised photo calendar on WhatsApp",
+    instagramTitle: "Behind<br><em>the details.</em>", instagramIntro: "Follow me on Instagram for updates, inspiration and a more personal look behind the scenes.", instagramFollow: "Follow me on Instagram", instagramOpen: "View post on Instagram", instagramPost: "Instagram post",
     customQuoteTitle: "Haven't found the right invitation?",
     customQuoteIntro: "Tell me what you have in mind and request a personalised estimate on WhatsApp.",
     customDesignFee: "If you do not have a ready design, I can suggest designs based on my own creative vision. The consultation costs 50 lei, which is deducted from the final price if you order from me. If you take the design I prepared to another provider, the fee will not be refunded.",
@@ -126,6 +183,9 @@ const copy = {
     selected: "options selected", included: "Included with this design", unavailable: "Unavailable for this design",
     sealRequired: "Choose a wax seal first",
     quantity: "Number of invitations", minimum: "The minimum order is 30 invitations.",
+    foreverTitle: "Forever frame", foreverDescription: "I'll arrange your invitation in a decorated frame, so you can keep this special memory on display.", foreverAdd: "Add the forever frame to your package", foreverPromotion: "Order by 31 January 2027 inclusive and enjoy 50% off.", foreverFrameAlt: "Wedding invitation in a decorated frame", foreverDetailsAlt: "Stationery details for the framed invitation",
+    foreverCardText: "Your invitation, preserved in a decorated frame.", foreverDiscover: "Discover the forever frame", foreverEyebrow: "A MEMORY TO KEEP", foreverPageLead: "Your invitation deserves a place in your story after the wedding, too.", foreverPageIntro: "I'll arrange your invitation in a decorated frame, so you can enjoy it every day and remember the beginning of your story together.",
+    foreverStoryEyebrow: "BEYOND THE WEDDING DAY", foreverStoryTitle: "Your story,<br><em>on display.</em>", foreverStoryText: "Your invitation holds the date, your names and the excitement of the beginning. Instead of resting in a box, it can become a personal keepsake in your home. A glance can bring you back to the day you said yes.", foreverStoryClosing: "I'll prepare it with care and decorative details, so a reminder of your day can stay close to you.", foreverOrder: "Ask me on WhatsApp", foreverMessage: "Hello! I'd like to know more about the forever frame.",
     invalidQuantity: "Enter a whole number of at least 30 invitations.",
     shipping: "Sameday delivery", shippingOptional: "Optional · 20 lei / order",
     customerName: "Your names (optional)", desiredDate: "Desired completion date (optional)",
@@ -238,16 +298,18 @@ const decor = [
     "The standard package includes a bottle and a bag. I also include complimentary envelopes for the tables, so guests can leave their monetary gifts."
   ]},
   {name: ["Panou de bun venit personalizat", "Személyre szabott üdvözlőtábla", "Personalised welcome sign"], images: imagePaths("decor/udvozlotabla", ["WhatsApp Image 2026-12-28 at 19.39.54.jpeg"]), price: null},
-  {name: ["Tote bag pentru domnișoarele de onoare", "Vászontáska koszorúslányoknak", "Bridesmaid tote bag"], images: imagePaths("decor/vaszontaska", ["WhatsApp Image 2026-12-28 at 19.40.40.jpeg", "WhatsApp Image 2026-12-28 at 19.42.22.jpeg"]), price: "50"},
+  {name: ["Tote bag pentru domnișoarele de onoare", "Vászontáska koszorúslányoknak", "Bridesmaid tote bag"], images: imagePaths("decor/vaszontaska", ["WhatsApp Image 2026-12-28 at 19.40.40.jpeg", "WhatsApp Image 2026-12-28 at 19.42.22.jpeg"]), price: "50", unit: "each", description: ["Disponibilă pe negru sau natur.", "Fekete vagy natúr színben kapható.", "Available in black or natural."]},
   {name: ["Arcadă florală", "Virágos árkád", "Floral arch"], images: imagePaths("decor/viragos arkad", ["WhatsApp Image 2026-12-28 at 19.49.31.jpeg"]), price: "700"},
-  {name: ["Încărcare fotografii prin cod QR", "QR-kódos képfeltöltés", "QR code photo upload"], price: "300"},
+  {name: ["Încărcare fotografii prin cod QR", "QR-kódos képfeltöltés", "QR code photo upload"], image: "images/qrupload/1.jpeg", price: "300", pageLink: "qr-upload.html"},
   {name: ["Suport floral pentru verighete", "Virágos gyűrűtartó", "Floral ring holder"], images: imagePaths("decor/gyurutarto", ["WhatsApp Image 2026-12-28 at 19.40.12.jpeg", "WhatsApp Image 2026-12-28 at 19.40.17.jpeg"]), price: "100"}
 ];
 
 const languageIndex = {ro: 0, hu: 1, en: 2};
 const freebiePreviews = {ro: "13_RO_habbit_01.jpg", hu: "11_HU_habbit_01.jpg", en: "6_EN_habbit_01.jpg"};
 const selections = products.map(() => new Set());
-const quoteDetails = products.map(() => ({quantity: "30", delivery: false, name: "", date: ""}));
+const quoteDetails = products.map(() => ({quantity: "30", delivery: false, forever: false, name: "", date: ""}));
+const foreverPromotionEnds = Date.parse("2027-02-01T00:00:00+02:00");
+let foreverExpiryTimer;
 const includedExtras = {
   0: [2],
   2: [7, 8],
@@ -261,6 +323,7 @@ const dialog = document.getElementById("product-dialog");
 const decorDialog = document.getElementById("decor-dialog");
 const productGrid = document.getElementById("product-grid");
 const decorList = document.getElementById("decor-list");
+const foreverPageOffer = document.querySelector(".forever-page-offer");
 let currentLanguage = "ro";
 let currentProduct = null;
 let currentDecor = null;
@@ -283,10 +346,41 @@ function renderList(items, language, translations) {
     const row = `<div class="price-row"><span>${item.name[index]}${note}</span><strong class="amount">${price}${unit}</strong></div>`;
     const isDecor = items === decor;
     const image = media(item, isDecor ? "decor-image" : "extra-thumb", translations.photoSoon, isDecor, isDecor ? item.name[index] : "");
+    if (isDecor && item.pageLink) {
+      return `<div class="decor-card"><a class="decor-card-button" href="${item.pageLink}?lang=${language}" data-page-link="${item.pageLink}" aria-label="${translations.viewDecorProduct}: ${item.name[index]}">${image}${row}<span class="view-product">${translations.viewDecorProduct}</span></a></div>`;
+    }
     return isDecor
       ? `<div class="decor-card"><button class="decor-card-button" type="button" data-decor="${itemIndex}"${item.id ? ` id="${item.id}"` : ""} aria-label="${translations.viewDecorProduct}: ${item.name[index]}">${image}${row}<span class="view-product">${translations.viewDecorProduct}</span></button></div>`
       : `<div class="extra-card">${image}${row}</div>`;
   }).join("");
+}
+
+function renderSeasonalCollection() {
+  const heading = document.body.dataset.page === "seasonal" ? "h2" : "h3";
+  document.querySelectorAll("[data-seasonal-collection]").forEach(collection => {
+    collection.innerHTML = `
+      <article class="seasonal-card">
+        <img src="images/seasonal/floral_calendar.jpeg" alt="" data-i18n-alt="seasonalFloralAlt" loading="lazy">
+        <${heading}>Floral Calendar</${heading}>
+        <p data-i18n="seasonalFloralDescription"></p>
+        <p class="seasonal-price" data-i18n="seasonalSmallPrice"></p>
+        <a class="text-link seasonal-order" data-seasonal-product="Floral Calendar" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer" data-i18n="seasonalOrder" data-i18n-aria="seasonalFloralOrder"></a>
+      </article>
+      <article class="seasonal-card">
+        <img src="images/seasonal/mr_fix_it_calendar.jpeg" alt="" data-i18n-alt="seasonalFixAlt" loading="lazy">
+        <${heading}>Mr. Fix-It Calendar</${heading}>
+        <p data-i18n="seasonalFixDescription"></p>
+        <p class="seasonal-price" data-i18n="seasonalSmallPrice"></p>
+        <a class="text-link seasonal-order" data-seasonal-product="Mr. Fix-It Calendar" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer" data-i18n="seasonalOrder" data-i18n-aria="seasonalFixOrder"></a>
+      </article>
+      <article class="seasonal-card">
+        <img src="images/seasonal/personalized_calendar.jpeg" alt="" data-i18n-alt="seasonalPersonalAlt" loading="lazy">
+        <${heading} data-i18n="seasonalPersonalTitle"></${heading}>
+        <p data-i18n="seasonalPersonalDescription"></p>
+        <p class="seasonal-price" data-i18n="seasonalPhotoPrice"></p>
+        <a class="button button-dark seasonal-order" data-seasonal-product="photo" href="https://wa.me/40770126599" target="_blank" rel="noopener noreferrer" data-i18n="seasonalOrder" data-i18n-aria="seasonalPhotoOrder"></a>
+      </article>`;
+  });
 }
 
 function setLanguage(language) {
@@ -294,6 +388,9 @@ function setLanguage(language) {
   renderSiteChrome(language);
   updatePageLinks(language);
   const translations = copy[language];
+  if (document.body.dataset.page === "seasonal") document.title = `${translations.seasonalEyebrow} | Friday Stories Studio`;
+  if (document.body.dataset.page === "qr-upload") document.title = `${translations.categoryQr} | Friday Stories Studio`;
+  if (document.body.dataset.page === "forever") document.title = `${translations.foreverTitle} | Friday Stories Studio`;
   const index = languageIndex[language];
   document.documentElement.lang = language;
   const freebiePreview = document.getElementById("freebie-preview");
@@ -314,6 +411,24 @@ function setLanguage(language) {
   document.querySelectorAll("[data-i18n-alt]").forEach(element => {
     element.alt = translations[element.dataset.i18nAlt];
   });
+  document.querySelectorAll(".instagram-post").forEach((post, i) => {
+    post.querySelector("iframe").title = `${translations.instagramPost} ${i + 1}`;
+    post.querySelector("a").setAttribute("aria-label", `${translations.instagramOpen} ${i + 1}`);
+  });
+  document.querySelectorAll(".seasonal-order").forEach(link => {
+    const product = link.dataset.seasonalProduct === "photo" ? translations.seasonalPhotoName : link.dataset.seasonalProduct;
+    link.href = `https://wa.me/40770126599?text=${encodeURIComponent(`${translations.seasonalMessage} ${product}`)}`;
+  });
+  document.querySelectorAll(".qr-order").forEach(link => {
+    link.href = `https://wa.me/40770126599?text=${encodeURIComponent(translations.qrMessage)}`;
+  });
+  document.querySelectorAll(".wedding-edit-order").forEach(link => {
+    link.href = `https://wa.me/40770126599?text=${encodeURIComponent(translations.weddingEditMessage)}`;
+  });
+  document.querySelectorAll(".forever-order").forEach(link => {
+    link.href = `https://wa.me/40770126599?text=${encodeURIComponent(translations.foreverMessage)}`;
+  });
+  if (foreverPageOffer) updateForeverOffer(foreverPageOffer);
   if (productGrid) productGrid.innerHTML = products.map((product, i) => {
     if (product.hidden) return "";
     const price = product.price ? `${product.price} lei` : translations.onRequest;
@@ -326,6 +441,7 @@ function setLanguage(language) {
     </button></article>`;
   }).join("");
   if (decorList) decorList.innerHTML = renderList(decor, language, translations);
+  initScrollReveal();
 }
 
 function productGallery(product, translations, index) {
@@ -402,6 +518,17 @@ function renderDialog() {
       <div class="dialog-meta">${size ? `${size} / ` : ""}${product.noOnline ? translations.noOnline : translations.online}</div>
       <p class="product-included">${product.noOnline ? translations.basicDesign : translations.includedDesign}</p>
       <div class="quote-field"><label for="quantity">${translations.quantity}</label><input id="quantity" data-quote="quantity" type="number" min="30" step="1" inputmode="numeric" required aria-describedby="quantity-help"><small id="quantity-help">${translations.minimum}</small></div>
+      <section class="forever-offer" aria-labelledby="forever-title">
+        <div class="forever-images">
+          <img src="images/forever/WhatsApp Image 2026-12-29 at 14.43.01.jpeg" alt="${translations.foreverFrameAlt}" loading="lazy">
+          <img src="images/forever/WhatsApp Image 2026-12-29 at 14.43.41.jpeg" alt="${translations.foreverDetailsAlt}" loading="lazy">
+        </div>
+        <h3 id="forever-title">${translations.foreverTitle}</h3>
+        <p>${translations.foreverDescription}</p>
+        <p class="forever-promotion">${translations.foreverPromotion}</p>
+        <a class="text-link" href="forever.html?lang=${currentLanguage}">${translations.foreverDiscover}</a>
+        <label class="forever-option"><input type="checkbox" data-quote="forever" ${details.forever ? "checked" : ""}><span>${translations.foreverAdd}</span><span class="forever-price"></span></label>
+      </section>
       <h3>${translations.chooseExtras}</h3>
       <p class="dialog-help">${translations.extrasHelp}</p>
       <div class="addon-list">${options}</div>
@@ -427,6 +554,13 @@ function formatPrice(bani) {
   return `${new Intl.NumberFormat(currentLanguage, {minimumFractionDigits: 2, maximumFractionDigits: 2}).format(bani / 100)} lei`;
 }
 
+function updateForeverOffer(offer) {
+  const promotionActive = Date.now() < foreverPromotionEnds;
+  offer.querySelector(".forever-promotion").hidden = !promotionActive;
+  offer.querySelector(".forever-price").innerHTML = promotionActive ? "<del>230 lei</del> <strong>115 lei</strong>" : "<strong>230 lei</strong>";
+  return promotionActive ? 11500 : 23000;
+}
+
 function updateQuote() {
   const product = products[currentProduct];
   const chosen = selections[currentProduct];
@@ -436,13 +570,14 @@ function updateQuote() {
   const quantityInput = dialog.querySelector('[data-quote="quantity"]');
   const summary = dialog.querySelector("#quote-summary");
   const link = dialog.querySelector("#whatsapp-link");
+  const foreverPrice = updateForeverOffer(dialog.querySelector(".forever-offer"));
   const quantity = quantityInput.valueAsNumber;
   quantityInput.setCustomValidity("");
   const validQuantity = quantityInput.validity.valid && Number.isSafeInteger(quantity) && quantity >= 30;
   const base = product.price && validQuantity ? priceInBani(product.price) * quantity : 0;
   const extrasTotal = validQuantity ? [...chosen].reduce((sum, i) => sum + priceInBani(extras[i].price) * (extras[i].unit === "order" ? 1 : quantity), 0) : 0;
   const delivery = details.delivery ? 2000 : 0;
-  const knownTotal = base + extrasTotal + delivery;
+  const knownTotal = base + extrasTotal + delivery + (details.forever ? foreverPrice : 0);
   if (!validQuantity || !Number.isSafeInteger(knownTotal)) {
     quantityInput.setCustomValidity(translations.invalidQuantity);
     summary.textContent = translations.invalidQuantity;
@@ -454,6 +589,7 @@ function updateQuote() {
   summary.innerHTML = `<h3>${translations.estimate}</h3>
     <div><span>${translations.invitationsCost}</span><strong>${product.price ? formatPrice(base) : translations.onRequest}</strong></div>
     <div><span>${translations.extrasCost}</span><strong>${formatPrice(extrasTotal)}</strong></div>
+    ${details.forever ? `<div><span>${translations.foreverTitle}</span><strong>${formatPrice(foreverPrice)}</strong></div>` : ""}
     <div><span>${translations.shippingCost}</span><strong>${formatPrice(delivery)}</strong></div>
     <div class="quote-total"><span>${product.price ? translations.total : translations.knownTotal}</span><strong>${formatPrice(knownTotal)}</strong></div>
     ${product.price ? "" : `<p>${translations.missingBase}</p>`}`;
@@ -467,6 +603,7 @@ function updateQuote() {
     product.noOnline ? translations.basicDesign : translations.includedDesign,
     `${translations.messageQuantity}: ${quantity}`,
     `${translations.messageExtras}:\n${selectedExtras.length ? selectedExtras.join("\n") : translations.messageNone}`,
+    details.forever ? `${translations.foreverTitle}: ${formatPrice(foreverPrice)}` : "",
     `${translations.messageDelivery}: ${details.delivery ? `${translations.messageYes} (20 lei)` : translations.messageNo}`,
     `${product.price ? translations.total : translations.knownTotal}: ${formatPrice(knownTotal)}`,
     product.price ? "" : translations.missingBase,
@@ -477,6 +614,17 @@ function updateQuote() {
   link.href = `https://wa.me/40770126599?text=${encodeURIComponent(message)}`;
 }
 
+function scheduleForeverExpiry() {
+  clearTimeout(foreverExpiryTimer);
+  const remaining = foreverPromotionEnds - Date.now();
+  if (remaining <= 0) return;
+  foreverExpiryTimer = setTimeout(() => {
+    if (dialog && dialog.open) updateQuote();
+    if (foreverPageOffer) updateForeverOffer(foreverPageOffer);
+    scheduleForeverExpiry();
+  }, Math.min(remaining, 2147483647));
+}
+
 if (productGrid && dialog) {
   productGrid.addEventListener("click", event => {
     const button = event.target.closest("[data-product]");
@@ -485,6 +633,7 @@ if (productGrid && dialog) {
     currentPhoto = 0;
     renderDialog();
     dialog.showModal();
+    scheduleForeverExpiry();
   });
 
   document.getElementById("dialog-content").addEventListener("change", event => {
@@ -516,9 +665,12 @@ if (productGrid && dialog) {
       return;
     }
     const link = event.target.closest("#whatsapp-link");
-    if (link && link.getAttribute("aria-disabled") === "true") {
-      event.preventDefault();
-      dialog.querySelector('[data-quote="quantity"]').reportValidity();
+    if (link) {
+      updateQuote();
+      if (link.getAttribute("aria-disabled") === "true") {
+        event.preventDefault();
+        dialog.querySelector('[data-quote="quantity"]').reportValidity();
+      }
     }
   });
 
@@ -572,7 +724,16 @@ document.addEventListener("click", event => {
   setLanguage(button.dataset.lang);
   document.querySelector(`[data-lang="${currentLanguage}"]`).focus({preventScroll: true});
 });
+renderSeasonalCollection();
 setLanguage(initialLanguage());
+if (foreverPageOffer) scheduleForeverExpiry();
+const welcomeCard = document.querySelector(".welcome-card");
+if (welcomeCard) {
+  welcomeCard.querySelector(".welcome-close").addEventListener("click", () => {
+    welcomeCard.hidden = true;
+  });
+  welcomeCard.hidden = false;
+}
 if (decorList && decorDialog && location.hash === "#photobooth") {
   const photobooth = document.getElementById("photobooth");
   photobooth.focus();
